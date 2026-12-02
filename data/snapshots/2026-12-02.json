@@ -1,0 +1,1623 @@
+{
+  "generated_at": "2026-12-02T13:10:30.978393Z",
+  "date": "2026-12-02",
+  "mood": "Risk-Off",
+  "indices": {
+    "NIFTY 50": {
+      "last": 25670.0,
+      "change": -223.25,
+      "pct": -0.86,
+      "year_high": 26373.2,
+      "year_low": 22179.9,
+      "advances": 10,
+      "declines": 39,
+      "unchanged": 1
+    },
+    "NIFTY NEXT 50": {
+      "last": 73433.0,
+      "change": -368.1,
+      "pct": -0.5,
+      "year_high": 75000.4,
+      "year_low": 59896.1,
+      "advances": 17,
+      "declines": 33,
+      "unchanged": 0
+    },
+    "NIFTY BANK": {
+      "last": 63785.55,
+      "change": -382.5,
+      "pct": -0.6,
+      "year_high": 65193.4,
+      "year_low": 49954.85,
+      "advances": 2,
+      "declines": 12,
+      "unchanged": 0
+    },
+    "NIFTY FINANCIAL SERVICES": {
+      "last": 28635.3,
+      "change": -188.4,
+      "pct": -0.65,
+      "year_high": 29168.8,
+      "year_low": 23373.95,
+      "advances": 3,
+      "declines": 17,
+      "unchanged": 0
+    },
+    "NIFTY MIDCAP SELECT": {
+      "last": 14422.3,
+      "change": -182.4,
+      "pct": -1.25,
+      "year_high": 15089.75,
+      "year_low": 12046.2,
+      "advances": 6,
+      "declines": 19,
+      "unchanged": 0
+    },
+    "NIFTY INDIA FPI 150": {
+      "last": 1617.0,
+      "change": -14.65,
+      "pct": -0.9,
+      "year_high": 1644.2,
+      "year_low": 1346.5,
+      "advances": 33,
+      "declines": 116,
+      "unchanged": 1
+    },
+    "NIFTY 100": {
+      "last": 26566.35,
+      "change": -213.55,
+      "pct": -0.8,
+      "year_high": 27014.25,
+      "year_low": 22720.45,
+      "advances": 27,
+      "declines": 72,
+      "unchanged": 1
+    },
+    "NIFTY 200": {
+      "last": 14546.95,
+      "change": -123.8,
+      "pct": -0.84,
+      "year_high": 14785.9,
+      "year_low": 12396.1,
+      "advances": 45,
+      "declines": 154,
+      "unchanged": 1
+    },
+    "NIFTY 500": {
+      "last": 24054.3,
+      "change": -194.5,
+      "pct": -0.8,
+      "year_high": 24390.2,
+      "year_low": 20385.65,
+      "advances": 125,
+      "declines": 374,
+      "unchanged": 2
+    },
+    "NIFTY MIDCAP 50": {
+      "last": 17948.3,
+      "change": -199.3,
+      "pct": -1.1,
+      "year_high": 18500.95,
+      "year_low": 14804.55,
+      "advances": 10,
+      "declines": 40,
+      "unchanged": 0
+    },
+    "NIFTY MIDCAP 100": {
+      "last": 62074.65,
+      "change": -650.85,
+      "pct": -1.04,
+      "year_high": 64450.9,
+      "year_low": 52032.85,
+      "advances": 18,
+      "declines": 82,
+      "unchanged": 0
+    },
+    "NIFTY SMALLCAP 100": {
+      "last": 19732.0,
+      "change": -84.05,
+      "pct": -0.42,
+      "year_high": 20187.8,
+      "year_low": 14986.0,
+      "advances": 25,
+      "declines": 75,
+      "unchanged": 0
+    },
+    "INDIA VIX": {
+      "last": 16.08,
+      "change": 0.31,
+      "pct": 1.93,
+      "year_high": 28.91,
+      "year_low": 8.72,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY MIDCAP 150": {
+      "last": 22715.55,
+      "change": -229.6,
+      "pct": -1.0,
+      "year_high": 23647.5,
+      "year_low": 19218.0,
+      "advances": 28,
+      "declines": 122,
+      "unchanged": 0
+    },
+    "NIFTY SMALLCAP 50": {
+      "last": 10072.6,
+      "change": -44.85,
+      "pct": -0.44,
+      "year_high": 10139.2,
+      "year_low": 7338.35,
+      "advances": 11,
+      "declines": 39,
+      "unchanged": 0
+    },
+    "NIFTY SMALLCAP 250": {
+      "last": 18015.3,
+      "change": -83.65,
+      "pct": -0.46,
+      "year_high": 18551.0,
+      "year_low": 14143.45,
+      "advances": 70,
+      "declines": 180,
+      "unchanged": 1
+    },
+    "NIFTY MIDSMALLCAP 400": {
+      "last": 21013.8,
+      "change": -172.15,
+      "pct": -0.81,
+      "year_high": 21770.3,
+      "year_low": 17390.85,
+      "advances": 98,
+      "declines": 302,
+      "unchanged": 1
+    },
+    "NIFTY500 MULTICAP 50:25:25": {
+      "last": 16888.95,
+      "change": -130.5,
+      "pct": -0.77,
+      "year_high": 17092.5,
+      "year_low": 14102.2,
+      "advances": 125,
+      "declines": 374,
+      "unchanged": 2
+    },
+    "NIFTY LARGEMIDCAP 250": {
+      "last": 17004.25,
+      "change": -153.65,
+      "pct": -0.9,
+      "year_high": 17267.7,
+      "year_low": 14445.65,
+      "advances": 55,
+      "declines": 194,
+      "unchanged": 1
+    },
+    "NIFTY TOTAL MARKET": {
+      "last": 13555.15,
+      "change": -107.2,
+      "pct": -0.78,
+      "year_high": 13735.75,
+      "year_low": 11436.55,
+      "advances": 224,
+      "declines": 524,
+      "unchanged": 4
+    },
+    "NIFTY MICROCAP 250": {
+      "last": 25136.8,
+      "change": -87.95,
+      "pct": -0.35,
+      "year_high": 26798.5,
+      "year_low": 18858.5,
+      "advances": 99,
+      "declines": 150,
+      "unchanged": 2
+    },
+    "NIFTY500 LARGEMIDSMALL EQUAL-CAP WEIGHTED": {
+      "last": 18691.0,
+      "change": -142.4,
+      "pct": -0.76,
+      "year_high": 18902.95,
+      "year_low": 15495.1,
+      "advances": 125,
+      "declines": 374,
+      "unchanged": 2
+    },
+    "NIFTY SMALLCAP 500": {
+      "last": 20416.55,
+      "change": -89.0,
+      "pct": -0.43,
+      "year_high": 21203.8,
+      "year_low": 15960.2,
+      "advances": 169,
+      "declines": 330,
+      "unchanged": 3
+    },
+    "NIFTY MIDSMALLCAP400 50:50": {
+      "last": 20528.4,
+      "change": -151.7,
+      "pct": -0.73,
+      "year_high": 21223.0,
+      "year_low": 16874.3,
+      "advances": 98,
+      "declines": 302,
+      "unchanged": 1
+    },
+    "NIFTY AUTO": {
+      "last": 28199.4,
+      "change": 21.3,
+      "pct": 0.08,
+      "year_high": 29865.5,
+      "year_low": 23560.1,
+      "advances": 9,
+      "declines": 6,
+      "unchanged": 0,
+      "catalyst": null,
+      "headline": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today",
+      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtbkl6M0xIRFFvVnA4NXAyQzZfcWt5dHBsUmNadV83Y2djTnZ5THVGVmc0UFFnMk5GLXhiMzlLd3hKdWJJRGNuTGlyV0NSc24ycVk4?oc=5"
+    },
+    "NIFTY FINANCIAL SERVICES 25/50": {
+      "last": 30493.5,
+      "change": -254.1,
+      "pct": -0.83,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 3,
+      "declines": 17,
+      "unchanged": 0
+    },
+    "NIFTY FMCG": {
+      "last": 48906.65,
+      "change": -721.65,
+      "pct": -1.45,
+      "year_high": 55559.05,
+      "year_low": 42006.0,
+      "advances": 0,
+      "declines": 15,
+      "unchanged": 0,
+      "catalyst": null,
+      "headline": "Closing Bell: Sensex, Nifty Extend Losses for 2nd Day; IT, FMCG and Realty Stocks Fall",
+      "source": "Dalal Street Investment Journal",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWjZUVVNlMkpUZzNuS1Brd2JRdG5Td3BCMEVXaWJPTGQzc0RQLVJmWnc1WUstMXl6MHYwYWF2bXhnMi02SW5ta3dEMXpZXzc1Qmd2a1gxd1ZPMUgxQk8tUDlKYW9JaWlYcnpORlY0djhaVXdyd3FINUcwTWNjbkFrVGFvZDRWdWZqSXYyYnZWQ2hXdl91UEoyNXFwQ3VRRXU5Ym5wMWhjQXRHQVVYVVVjOFpBQTM0OGdGM3Q1MWxqYXR1djZmdERjRUprdw?oc=5"
+    },
+    "NIFTY IT": {
+      "last": 32547.25,
+      "change": -746.5,
+      "pct": -2.24,
+      "year_high": 40301.4,
+      "year_low": 25699.1,
+      "advances": 1,
+      "declines": 9,
+      "unchanged": 0,
+      "catalyst": null,
+      "headline": "India\u2019s Local Funds Cash Out at Record Pace as Foreigners Pile Into Stocks",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3c0MmZ2YUZiNUpPWjZLbDBTYUswb1JoSGVCbi1BNk1qZHFydU1RNTZsZkFfX0hYWklMcGFYOVBmdGFUQjZLQlBhM2dzWEdSTUhJV3NwVWUzTUh1QTJSYUF0T1VZNWdTMGZSUTJ1OEhtZGpvbFh6OFRPSXYyWjRBZ3NWQW5RTUI3ZU16dXFZV1otR0o5VUNNSG1adk52Qkw3SjVvMjZRMENlNWw5TXBObEVOaFpSeDU4Zk9icGI1QXRrY2ZOREpV?oc=5"
+    },
+    "NIFTY MEDIA": {
+      "last": 1677.85,
+      "change": -0.6,
+      "pct": -0.04,
+      "year_high": 1800.75,
+      "year_low": 1245.05,
+      "advances": 5,
+      "declines": 5,
+      "unchanged": 0
+    },
+    "NIFTY METAL": {
+      "last": 11896.55,
+      "change": -18.8,
+      "pct": -0.16,
+      "year_high": 13931.35,
+      "year_low": 9968.4,
+      "advances": 6,
+      "declines": 9,
+      "unchanged": 0
+    },
+    "NIFTY PHARMA": {
+      "last": 29612.6,
+      "change": 9.05,
+      "pct": 0.03,
+      "year_high": 29754.0,
+      "year_low": 21149.9,
+      "advances": 6,
+      "declines": 14,
+      "unchanged": 0,
+      "catalyst": null,
+      "headline": "Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWVlc21kM3Fvbms4SjNSY2VnQVAxRnBvQUZIY2wxbG42MjQzdks2ZGswQTNaSEFFSzlMeTgzek9yZnJySEM1TGxBNFpQY2xfdlBxaGFYcS11NzlvSERqZXdQTmkxNVNfRlVyWWktbHZVaWdjcGtJeVUwLWFuajRGWUh6RTB6VHdzcDFPSlZCaThUWktZZExGTWRZdHVPbVZPSUJvWkVham9QYkZvWm5IZXU1TTdLS3hNZlhCdXdpRGJidXN6WUZKT0hManJRbEE10gHWAUFVX3lxTE40eHI2d0xrWFJmWXFaX1VKYnlEYUR4aWR3LVhKS3A4MmxnWXo3QTZKVWFxY2pkMlpfeG9oMW5OMUl2dEZvZFdJNG9WOWlzVzh1Mnd5OXFrQXhfV0xQclRDMDliZFYybU9DZXFfUjRBTzh6T2R2NnRVSGJzeEpQUV92elRlUFpUOXJQcGVvb2NMOENDbnR2UVpWanpDWGpZTDI0aWRrQXM0WXJXZXRvWC00QzlHbjhuTV91dDEwdDB1ekJXR0FLVmJkOEtTVXJlcGF3dGVEVmc?oc=5"
+    },
+    "NIFTY PSU BANK": {
+      "last": 9582.3,
+      "change": -42.25,
+      "pct": -0.44,
+      "year_high": 9980.5,
+      "year_low": 7809.15,
+      "advances": 2,
+      "declines": 10,
+      "unchanged": 0
+    },
+    "NIFTY PRIVATE BANK": {
+      "last": 31517.3,
+      "change": -136.3,
+      "pct": -0.43,
+      "year_high": 31927.35,
+      "year_low": 23957.45,
+      "advances": 2,
+      "declines": 8,
+      "unchanged": 0
+    },
+    "NIFTY REALTY": {
+      "last": 958.7,
+      "change": -9.9,
+      "pct": -1.02,
+      "year_high": 1003.55,
+      "year_low": 638.65,
+      "advances": 2,
+      "declines": 8,
+      "unchanged": 0
+    },
+    "NIFTY HEALTHCARE INDEX": {
+      "last": 18009.0,
+      "change": 4.95,
+      "pct": 0.03,
+      "year_high": 18123.15,
+      "year_low": 13536.5,
+      "advances": 6,
+      "declines": 14,
+      "unchanged": 0
+    },
+    "NIFTY CONSUMER DURABLES": {
+      "last": 38203.95,
+      "change": -400.55,
+      "pct": -1.04,
+      "year_high": 40964.55,
+      "year_low": 32587.95,
+      "advances": 3,
+      "declines": 11,
+      "unchanged": 0
+    },
+    "NIFTY OIL & GAS": {
+      "last": 11258.5,
+      "change": -153.55,
+      "pct": -1.35,
+      "year_high": 12445.7,
+      "year_low": 10203.7,
+      "advances": 3,
+      "declines": 12,
+      "unchanged": 0
+    },
+    "NIFTY MIDSMALL HEALTHCARE": {
+      "last": 56118.95,
+      "change": -135.9,
+      "pct": -0.24,
+      "year_high": 56505.45,
+      "year_low": 40352.9,
+      "advances": 8,
+      "declines": 22,
+      "unchanged": 0
+    },
+    "NIFTY FINANCIAL SERVICES EX-BANK": {
+      "last": 32116.5,
+      "change": -453.05,
+      "pct": -1.39,
+      "year_high": 33301.05,
+      "year_low": 26788.05,
+      "advances": 3,
+      "declines": 27,
+      "unchanged": 0
+    },
+    "NIFTY MIDSMALL FINANCIAL SERVICES": {
+      "last": 22484.6,
+      "change": -331.8,
+      "pct": -1.45,
+      "year_high": 23193.65,
+      "year_low": 18013.2,
+      "advances": 2,
+      "declines": 28,
+      "unchanged": 0
+    },
+    "NIFTY MIDSMALL IT & TELECOM": {
+      "last": 10058.85,
+      "change": -118.75,
+      "pct": -1.17,
+      "year_high": 10591.6,
+      "year_low": 7748.35,
+      "advances": 5,
+      "declines": 15,
+      "unchanged": 0
+    },
+    "NIFTY CHEMICALS": {
+      "last": 29220.8,
+      "change": -4.4,
+      "pct": -0.02,
+      "year_high": 31895.45,
+      "year_low": 24851.65,
+      "advances": 9,
+      "declines": 11,
+      "unchanged": 0
+    },
+    "NIFTY500 HEALTHCARE": {
+      "last": 23449.6,
+      "change": -3.2,
+      "pct": -0.01,
+      "year_high": 23561.85,
+      "year_low": 16294.6,
+      "advances": 16,
+      "declines": 28,
+      "unchanged": 0
+    },
+    "NIFTY REITS & REALTY": {
+      "last": 1946.6,
+      "change": -6.25,
+      "pct": -0.32,
+      "year_high": 2012.9,
+      "year_low": 1632.55,
+      "advances": 7,
+      "declines": 8,
+      "unchanged": 0
+    },
+    "NIFTY CEMENT": {
+      "last": 14490.85,
+      "change": -188.7,
+      "pct": -1.29,
+      "year_high": 18188.6,
+      "year_low": 13152.3,
+      "advances": 2,
+      "declines": 10,
+      "unchanged": 0
+    },
+    "NIFTY DIVIDEND OPPORTUNITIES 50": {
+      "last": 5912.4,
+      "change": -79.5,
+      "pct": -1.33,
+      "year_high": 6584.65,
+      "year_low": 5311.2,
+      "advances": 7,
+      "declines": 43,
+      "unchanged": 0
+    },
+    "NIFTY GROWTH SECTORS 15": {
+      "last": 12002.45,
+      "change": -129.25,
+      "pct": -1.07,
+      "year_high": 12852.45,
+      "year_low": 10217.05,
+      "advances": 5,
+      "declines": 10,
+      "unchanged": 0
+    },
+    "NIFTY100 QUALITY 30": {
+      "last": 5850.75,
+      "change": -49.75,
+      "pct": -0.84,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 10,
+      "declines": 20,
+      "unchanged": 0
+    },
+    "NIFTY50 VALUE 20": {
+      "last": 12684.25,
+      "change": -128.3,
+      "pct": -1.0,
+      "year_high": 13684.4,
+      "year_low": 10956.65,
+      "advances": 2,
+      "declines": 18,
+      "unchanged": 0
+    },
+    "NIFTY50 TR 2X LEVERAGE": {
+      "last": 20225.35,
+      "change": -358.1,
+      "pct": -1.74,
+      "year_high": 22391.2,
+      "year_low": 15270.8,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY50 PR 2X LEVERAGE": {
+      "last": 13244.15,
+      "change": -234.5,
+      "pct": -1.74,
+      "year_high": 14963.8,
+      "year_low": 10016.1,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY50 TR 1X INVERSE": {
+      "last": 169.3,
+      "change": 1.5,
+      "pct": 0.89,
+      "year_high": 195.3,
+      "year_low": 162.25,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY50 PR 1X INVERSE": {
+      "last": 208.9,
+      "change": 1.85,
+      "pct": 0.89,
+      "year_high": 240.75,
+      "year_low": 198.3,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY50 DIVIDEND POINTS": {
+      "last": 216.43,
+      "change": 0.0,
+      "pct": 0.0,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY ALPHA 50": {
+      "last": 55483.0,
+      "change": -58.8,
+      "pct": -0.11,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 18,
+      "declines": 32,
+      "unchanged": 0
+    },
+    "NIFTY50 EQUAL WEIGHT": {
+      "last": 33848.7,
+      "change": -299.0,
+      "pct": -0.88,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 10,
+      "declines": 39,
+      "unchanged": 1
+    },
+    "NIFTY100 EQUAL WEIGHT": {
+      "last": 35166.75,
+      "change": -278.3,
+      "pct": -0.79,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 27,
+      "declines": 72,
+      "unchanged": 1
+    },
+    "NIFTY100 LOW VOLATILITY 30": {
+      "last": 20638.0,
+      "change": -230.7,
+      "pct": -1.11,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 4,
+      "declines": 26,
+      "unchanged": 0
+    },
+    "NIFTY200 QUALITY 30": {
+      "last": 20100.1,
+      "change": -254.35,
+      "pct": -1.25,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 5,
+      "declines": 25,
+      "unchanged": 0
+    },
+    "NIFTY ALPHA LOW-VOLATILITY 30": {
+      "last": 26925.75,
+      "change": -202.15,
+      "pct": -0.75,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 8,
+      "declines": 22,
+      "unchanged": 0
+    },
+    "NIFTY200 MOMENTUM 30": {
+      "last": 30428.55,
+      "change": -153.2,
+      "pct": -0.5,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 13,
+      "declines": 17,
+      "unchanged": 0
+    },
+    "NIFTY MIDCAP150 QUALITY 50": {
+      "last": 23393.2,
+      "change": -271.4,
+      "pct": -1.15,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 8,
+      "declines": 42,
+      "unchanged": 0
+    },
+    "NIFTY200 ALPHA 30": {
+      "last": 26587.25,
+      "change": -181.9,
+      "pct": -0.68,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 10,
+      "declines": 20,
+      "unchanged": 0
+    },
+    "NIFTY MIDCAP150 MOMENTUM 50": {
+      "last": 63657.25,
+      "change": -564.7,
+      "pct": -0.88,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 12,
+      "declines": 38,
+      "unchanged": 0
+    },
+    "NIFTY500 MOMENTUM 50": {
+      "last": 55142.25,
+      "change": -142.05,
+      "pct": -0.26,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 21,
+      "declines": 29,
+      "unchanged": 0
+    },
+    "NIFTY MIDSMALLCAP400 MOMENTUM QUALITY 100": {
+      "last": 52279.85,
+      "change": -445.35,
+      "pct": -0.84,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 20,
+      "declines": 80,
+      "unchanged": 0
+    },
+    "NIFTY SMALLCAP250 MOMENTUM QUALITY 100": {
+      "last": 48710.4,
+      "change": -140.3,
+      "pct": -0.29,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 24,
+      "declines": 75,
+      "unchanged": 1
+    },
+    "NIFTY TOP 10 EQUAL WEIGHT": {
+      "last": 9517.85,
+      "change": -83.6,
+      "pct": -0.87,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 1,
+      "declines": 9,
+      "unchanged": 0
+    },
+    "NIFTY ALPHA QUALITY LOW-VOLATILITY 30": {
+      "last": 23124.2,
+      "change": -166.45,
+      "pct": -0.71,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 8,
+      "declines": 22,
+      "unchanged": 0
+    },
+    "NIFTY ALPHA QUALITY VALUE LOW-VOLATILITY 30": {
+      "last": 20075.15,
+      "change": -189.7,
+      "pct": -0.94,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 8,
+      "declines": 22,
+      "unchanged": 0
+    },
+    "NIFTY HIGH BETA 50": {
+      "last": 4359.0,
+      "change": -50.4,
+      "pct": -1.14,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 10,
+      "declines": 40,
+      "unchanged": 0
+    },
+    "NIFTY LOW VOLATILITY 50": {
+      "last": 25136.75,
+      "change": -251.6,
+      "pct": -0.99,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 7,
+      "declines": 43,
+      "unchanged": 0
+    },
+    "NIFTY QUALITY LOW-VOLATILITY 30": {
+      "last": 17303.85,
+      "change": -150.95,
+      "pct": -0.86,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 7,
+      "declines": 23,
+      "unchanged": 0
+    },
+    "NIFTY SMALLCAP250 QUALITY 50": {
+      "last": 24860.25,
+      "change": -194.45,
+      "pct": -0.78,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 10,
+      "declines": 40,
+      "unchanged": 0
+    },
+    "NIFTY TOP 15 EQUAL WEIGHT": {
+      "last": 10651.1,
+      "change": -98.9,
+      "pct": -0.92,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 3,
+      "declines": 12,
+      "unchanged": 0
+    },
+    "NIFTY100 ALPHA 30": {
+      "last": 17839.6,
+      "change": -49.55,
+      "pct": -0.28,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 15,
+      "declines": 15,
+      "unchanged": 0
+    },
+    "NIFTY200 VALUE 30": {
+      "last": 14696.6,
+      "change": -194.55,
+      "pct": -1.31,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 3,
+      "declines": 27,
+      "unchanged": 0
+    },
+    "NIFTY500 EQUAL WEIGHT": {
+      "last": 14606.75,
+      "change": -113.35,
+      "pct": -0.77,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 125,
+      "declines": 374,
+      "unchanged": 2
+    },
+    "NIFTY500 MULTICAP MOMENTUM QUALITY 50": {
+      "last": 41277.9,
+      "change": -234.3,
+      "pct": -0.56,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 13,
+      "declines": 37,
+      "unchanged": 0
+    },
+    "NIFTY500 VALUE 50": {
+      "last": 15479.9,
+      "change": -179.25,
+      "pct": -1.14,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 7,
+      "declines": 43,
+      "unchanged": 0
+    },
+    "NIFTY TOP 20 EQUAL WEIGHT": {
+      "last": 9516.55,
+      "change": -97.65,
+      "pct": -1.02,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 3,
+      "declines": 16,
+      "unchanged": 1
+    },
+    "NIFTY500 QUALITY 50": {
+      "last": 19253.9,
+      "change": -259.6,
+      "pct": -1.33,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 9,
+      "declines": 41,
+      "unchanged": 0
+    },
+    "NIFTY500 LOW VOLATILITY 50": {
+      "last": 22831.95,
+      "change": -213.1,
+      "pct": -0.92,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 9,
+      "declines": 41,
+      "unchanged": 0
+    },
+    "NIFTY500 MULTIFACTOR MQVLV 50": {
+      "last": 30071.2,
+      "change": -368.9,
+      "pct": -1.21,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 6,
+      "declines": 44,
+      "unchanged": 0
+    },
+    "NIFTY50 USD": {
+      "last": 9567.95,
+      "change": -129.95,
+      "pct": -1.33,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY500 FLEXICAP QUALITY 30": {
+      "last": 10163.7,
+      "change": -132.05,
+      "pct": -1.28,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 3,
+      "declines": 27,
+      "unchanged": 0
+    },
+    "NIFTY TOTAL MARKET MOMENTUM QUALITY 50": {
+      "last": 44618.75,
+      "change": -274.6,
+      "pct": -0.61,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 18,
+      "declines": 32,
+      "unchanged": 0
+    },
+    "NIFTY COMMODITIES": {
+      "last": 9375.65,
+      "change": -81.1,
+      "pct": -0.86,
+      "year_high": 10569.65,
+      "year_low": 8665.65,
+      "advances": 6,
+      "declines": 24,
+      "unchanged": 0
+    },
+    "NIFTY INDIA CONSUMPTION": {
+      "last": 12233.35,
+      "change": -92.3,
+      "pct": -0.75,
+      "year_high": 12490.6,
+      "year_low": 10298.5,
+      "advances": 9,
+      "declines": 20,
+      "unchanged": 1
+    },
+    "NIFTY CPSE": {
+      "last": 6295.15,
+      "change": -65.7,
+      "pct": -1.03,
+      "year_high": 7593.35,
+      "year_low": 5783.9,
+      "advances": 0,
+      "declines": 11,
+      "unchanged": 0
+    },
+    "NIFTY ENERGY": {
+      "last": 37134.65,
+      "change": -321.9,
+      "pct": -0.86,
+      "year_high": 41828.55,
+      "year_low": 32890.3,
+      "advances": 10,
+      "declines": 30,
+      "unchanged": 0
+    },
+    "NIFTY INFRASTRUCTURE": {
+      "last": 9448.7,
+      "change": -114.6,
+      "pct": -1.2,
+      "year_high": 9792.6,
+      "year_low": 8425.35,
+      "advances": 7,
+      "declines": 23,
+      "unchanged": 0
+    },
+    "NIFTY100 LIQUID 15": {
+      "last": 8150.8,
+      "change": -89.45,
+      "pct": -1.09,
+      "year_high": 8310.55,
+      "year_low": 6565.7,
+      "advances": 3,
+      "declines": 11,
+      "unchanged": 1
+    },
+    "NIFTY MIDCAP LIQUID 15": {
+      "last": 16708.15,
+      "change": -244.1,
+      "pct": -1.44,
+      "year_high": 17721.85,
+      "year_low": 13702.75,
+      "advances": 4,
+      "declines": 11,
+      "unchanged": 0
+    },
+    "NIFTY MNC": {
+      "last": 31194.15,
+      "change": -201.45,
+      "pct": -0.64,
+      "year_high": 34028.0,
+      "year_low": 27418.65,
+      "advances": 8,
+      "declines": 22,
+      "unchanged": 0
+    },
+    "NIFTY PSE": {
+      "last": 9570.9,
+      "change": -104.65,
+      "pct": -1.08,
+      "year_high": 10839.05,
+      "year_low": 8757.8,
+      "advances": 3,
+      "declines": 17,
+      "unchanged": 0
+    },
+    "NIFTY SERVICES SECTOR": {
+      "last": 33151.1,
+      "change": -409.9,
+      "pct": -1.22,
+      "year_high": 34549.75,
+      "year_low": 28232.65,
+      "advances": 4,
+      "declines": 25,
+      "unchanged": 1
+    },
+    "NIFTY100 ESG SECTOR LEADERS": {
+      "last": 4232.8,
+      "change": -33.35,
+      "pct": -0.78,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 17,
+      "declines": 42,
+      "unchanged": 1
+    },
+    "NIFTY INDIA DIGITAL": {
+      "last": 8821.7,
+      "change": -143.95,
+      "pct": -1.61,
+      "year_high": 9723.25,
+      "year_low": 7233.65,
+      "advances": 11,
+      "declines": 38,
+      "unchanged": 1
+    },
+    "NIFTY100 ESG": {
+      "last": 5196.55,
+      "change": -36.2,
+      "pct": -0.69,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 24,
+      "declines": 54,
+      "unchanged": 1
+    },
+    "NIFTY INDIA MANUFACTURING": {
+      "last": 16145.35,
+      "change": -44.4,
+      "pct": -0.27,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 28,
+      "declines": 49,
+      "unchanged": 0
+    },
+    "NIFTY INDIA CORPORATE GROUP INDEX - TATA GROUP 25% CAP": {
+      "last": 14389.25,
+      "change": -230.35,
+      "pct": -1.58,
+      "year_high": 15588.85,
+      "year_low": 13045.5,
+      "advances": 3,
+      "declines": 7,
+      "unchanged": 0
+    },
+    "NIFTY500 MULTICAP INDIA MANUFACTURING 50:30:20": {
+      "last": 17015.4,
+      "change": -57.65,
+      "pct": -0.34,
+      "year_high": 17180.3,
+      "year_low": 14148.2,
+      "advances": 26,
+      "declines": 49,
+      "unchanged": 0
+    },
+    "NIFTY500 MULTICAP INFRASTRUCTURE 50:30:20": {
+      "last": 14581.55,
+      "change": -150.45,
+      "pct": -1.02,
+      "year_high": 14885.8,
+      "year_low": 12542.85,
+      "advances": 16,
+      "declines": 58,
+      "unchanged": 1
+    },
+    "NIFTY INDIA DEFENCE": {
+      "last": 9646.95,
+      "change": -19.3,
+      "pct": -0.2,
+      "year_high": 10067.2,
+      "year_low": 7184.9,
+      "advances": 10,
+      "declines": 12,
+      "unchanged": 0
+    },
+    "NIFTY INDIA TOURISM": {
+      "last": 8482.05,
+      "change": -121.1,
+      "pct": -1.41,
+      "year_high": 8753.6,
+      "year_low": 6502.65,
+      "advances": 2,
+      "declines": 9,
+      "unchanged": 0
+    },
+    "NIFTY CAPITAL MARKETS": {
+      "last": 5951.3,
+      "change": -92.25,
+      "pct": -1.53,
+      "year_high": 6125.3,
+      "year_low": 4209.75,
+      "advances": 1,
+      "declines": 16,
+      "unchanged": 0
+    },
+    "NIFTY EV & NEW AGE AUTOMOTIVE": {
+      "last": 3211.65,
+      "change": -12.45,
+      "pct": -0.39,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 15,
+      "declines": 22,
+      "unchanged": 0
+    },
+    "NIFTY INDIA NEW AGE CONSUMPTION": {
+      "last": 12257.35,
+      "change": -89.3,
+      "pct": -0.72,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 19,
+      "declines": 55,
+      "unchanged": 1
+    },
+    "NIFTY INDIA SELECT 5 CORPORATE GROUPS (MAATR)": {
+      "last": 38786.1,
+      "change": -309.9,
+      "pct": -0.79,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 11,
+      "declines": 29,
+      "unchanged": 0
+    },
+    "NIFTY MOBILITY": {
+      "last": 23596.65,
+      "change": -96.8,
+      "pct": -0.41,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 10,
+      "declines": 19,
+      "unchanged": 1
+    },
+    "NIFTY100 ENHANCED ESG": {
+      "last": 5231.5,
+      "change": -36.45,
+      "pct": -0.69,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": 23,
+      "declines": 53,
+      "unchanged": 1
+    },
+    "NIFTY CORE HOUSING": {
+      "last": 15516.65,
+      "change": -154.2,
+      "pct": -0.98,
+      "year_high": 16233.55,
+      "year_low": 12788.2,
+      "advances": 6,
+      "declines": 24,
+      "unchanged": 0
+    },
+    "NIFTY HOUSING": {
+      "last": 12119.4,
+      "change": -88.9,
+      "pct": -0.73,
+      "year_high": 12407.95,
+      "year_low": 10358.7,
+      "advances": 8,
+      "declines": 42,
+      "unchanged": 0
+    },
+    "NIFTY IPO": {
+      "last": 2464.7,
+      "change": -15.5,
+      "pct": -0.62,
+      "year_high": 2494.5,
+      "year_low": 1774.6,
+      "advances": 50,
+      "declines": 77,
+      "unchanged": 1
+    },
+    "NIFTY MIDSMALL INDIA CONSUMPTION": {
+      "last": 18730.75,
+      "change": -204.75,
+      "pct": -1.08,
+      "year_high": 19302.95,
+      "year_low": 15614.35,
+      "advances": 5,
+      "declines": 25,
+      "unchanged": 0
+    },
+    "NIFTY NON-CYCLICAL CONSUMER": {
+      "last": 15704.35,
+      "change": -180.3,
+      "pct": -1.14,
+      "year_high": 16173.05,
+      "year_low": 13311.1,
+      "advances": 6,
+      "declines": 23,
+      "unchanged": 1
+    },
+    "NIFTY RURAL": {
+      "last": 15417.3,
+      "change": -139.9,
+      "pct": -0.9,
+      "year_high": 16396.4,
+      "year_low": 13562.35,
+      "advances": 14,
+      "declines": 61,
+      "unchanged": 0
+    },
+    "NIFTY SHARIAH 25": {
+      "last": 8127.35,
+      "change": -111.15,
+      "pct": -1.35,
+      "year_high": 8562.1,
+      "year_low": 7196.6,
+      "advances": 3,
+      "declines": 22,
+      "unchanged": 0
+    },
+    "NIFTY TRANSPORTATION & LOGISTICS": {
+      "last": 26336.7,
+      "change": -72.05,
+      "pct": -0.27,
+      "year_high": 27025.05,
+      "year_low": 21355.4,
+      "advances": 11,
+      "declines": 18,
+      "unchanged": 1
+    },
+    "NIFTY50 SHARIAH": {
+      "last": 4429.05,
+      "change": -58.25,
+      "pct": -1.3,
+      "year_high": 4982.45,
+      "year_low": 3857.2,
+      "advances": 2,
+      "declines": 14,
+      "unchanged": 1
+    },
+    "NIFTY500 SHARIAH": {
+      "last": 7000.35,
+      "change": -71.0,
+      "pct": -1.0,
+      "year_high": 7285.7,
+      "year_low": 6162.95,
+      "advances": 53,
+      "declines": 149,
+      "unchanged": 2
+    },
+    "NIFTY SME EMERGE": {
+      "last": 14187.9,
+      "change": -5.25,
+      "pct": -0.04,
+      "year_high": 17223.65,
+      "year_low": 11015.55,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY INDIA INTERNET": {
+      "last": 1455.8,
+      "change": -12.15,
+      "pct": -0.83,
+      "year_high": 1507.95,
+      "year_low": 1056.45,
+      "advances": 7,
+      "declines": 15,
+      "unchanged": 1
+    },
+    "NIFTY WAVES": {
+      "last": 1834.15,
+      "change": -8.65,
+      "pct": -0.47,
+      "year_high": 2789.8,
+      "year_low": 1581.05,
+      "advances": 15,
+      "declines": 26,
+      "unchanged": 2
+    },
+    "NIFTY INDIA INFRASTRUCTURE & LOGISTICS": {
+      "last": 11844.15,
+      "change": -96.3,
+      "pct": -0.81,
+      "year_high": 12549.95,
+      "year_low": 9210.4,
+      "advances": 24,
+      "declines": 75,
+      "unchanged": 1
+    },
+    "NIFTY INDIA RAILWAYS PSU": {
+      "last": 2534.6,
+      "change": -56.1,
+      "pct": -2.17,
+      "year_high": 4005.5,
+      "year_low": 2391.35,
+      "advances": 2,
+      "declines": 15,
+      "unchanged": 0
+    },
+    "NIFTY CONGLOMERATE 50": {
+      "last": 14951.55,
+      "change": -117.9,
+      "pct": -0.78,
+      "year_high": 15692.3,
+      "year_low": 12226.8,
+      "advances": 11,
+      "declines": 39,
+      "unchanged": 0
+    },
+    "NIFTY 8-13 YR G-SEC": {
+      "last": 3022.13,
+      "change": -4.03,
+      "pct": -0.13,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY 10 YR BENCHMARK G-SEC": {
+      "last": 2644.75,
+      "change": -3.56,
+      "pct": -0.13,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY 10 YR BENCHMARK G-SEC (CLEAN PRICE)": {
+      "last": 847.16,
+      "change": -1.31,
+      "pct": -0.15,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY 4-8 YR G-SEC INDEX": {
+      "last": 3317.92,
+      "change": -3.76,
+      "pct": -0.11,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY 11-15 YR G-SEC INDEX": {
+      "last": 3345.46,
+      "change": -2.01,
+      "pct": -0.05,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY 15 YR AND ABOVE G-SEC INDEX": {
+      "last": 3514.41,
+      "change": -1.38,
+      "pct": -0.03,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY COMPOSITE G-SEC INDEX": {
+      "last": 3113.75,
+      "change": -3.59,
+      "pct": -0.11,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY BHARAT BOND INDEX - APRIL 2030": {
+      "last": 1609.82,
+      "change": 1.06,
+      "pct": 0.06,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY BHARAT BOND INDEX - APRIL 2031": {
+      "last": 1458.79,
+      "change": 0.3,
+      "pct": 0.02,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY BHARAT BOND INDEX - APRIL 2032": {
+      "last": 1320.74,
+      "change": 0.28,
+      "pct": 0.02,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    },
+    "NIFTY BHARAT BOND INDEX - APRIL 2033": {
+      "last": 1278.62,
+      "change": 0.26,
+      "pct": 0.02,
+      "year_high": 0.0,
+      "year_low": 0.0,
+      "advances": null,
+      "declines": null,
+      "unchanged": null
+    }
+  },
+  "vix": {
+    "last": 16.08,
+    "change": 0.31,
+    "pct": 1.93,
+    "year_high": 28.91,
+    "year_low": 8.72,
+    "advances": null,
+    "declines": null,
+    "unchanged": null
+  },
+  "breadth": {
+    "new_52w_highs": 0,
+    "new_52w_lows": 0
+  },
+  "movers": {
+    "gainers": [
+      {
+        "symbol": "TRENT",
+        "ltp": 3450.0,
+        "pct": 3.76,
+        "catalyst": null,
+        "headline": "Wipro Share Price Falls Nearly 2% as Nifty IT Index Slumps 2.5%: Key Reasons Behind the Decline",
+        "source": "Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZUpiWGR6RUpLeHktUVBldWtiQVA4STQ4aWR6ME1WdW85dnB6eHV3SFZUcXdkLXR6VnJjYjVBaFBGeXhyVWxudTUxU1JIRzhrSk00MTlpLVBHU1lDQnBlVVlIT19VZGFYelhESk0xSWJQRk1TbVhTQ0JwdlVKQmJUMWV4OHBaeUhDZDQxVXRCYzMwLUV4VkFoWnE1MTBJMnhJS0hOR1hwekI3bU1ZUi1EcHlmeFZ3ZGZQY0txWkk2TEJkX1BHV05R?oc=5"
+      },
+      {
+        "symbol": "ADANIPORTS",
+        "ltp": 1904.0,
+        "pct": 1.95,
+        "catalyst": null,
+        "headline": "Adani Ports Reports 22% Rise in November Cargo Volume to 50 MMT; Shares Rise 0.82%",
+        "source": "HDFC Sky",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42a3I3eGZoMDVGUjU0ZFlydFpISUlCeDFpTkVDeWdCYkJBbWl1VjRWU0E0aDVVZHhPLXBvZHhveF9tc2ozSmsxX05CTkVpN1NTeV9CQ2Y5U3dmSjJoT1ZGYTUxTkRhX00?oc=5"
+      },
+      {
+        "symbol": "MAXHEALTH",
+        "ltp": 1048.0,
+        "pct": 1.28,
+        "catalyst": null,
+        "headline": null,
+        "source": null,
+        "link": null
+      },
+      {
+        "symbol": "HINDALCO",
+        "ltp": 921.4,
+        "pct": 1.22
+      },
+      {
+        "symbol": "BAJAJ-AUTO",
+        "ltp": 10293.0,
+        "pct": 0.58
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "TCS",
+        "ltp": 2522.3,
+        "pct": -3.92,
+        "catalyst": null,
+        "headline": "Nifty IT Index Falls Nearly 3% Despite Global AI Rally; TCS, Infosys and Tech Mahindra Shares Decline",
+        "source": "Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1QzdnZZMC1vWnItUlFRN0p2REpkVFlRQUxRWkZnS2d5MHBMODVPelM0OXhUdUg2dVdLRTQ5SFNNRTdVSUhqQ1ZxY3o4TGVrNDVOWGhLclp1QVZkczBNQ0ppVWJqbU93eGNNajUwNE5ad1pLSEN4a0VSQUVhcWxBTjc3Nlo1ZW1RWHpXbTZOelI2WDljaU44ak12cE9OTGUxSzZzUkRVdjAzWHVqWlVMaWpCVURaUWZ6OXJnekpzdnZma0VyYUZQd1l6VG4yaXJ0N2xkaUtaVWY?oc=5"
+      },
+      {
+        "symbol": "INDIGO",
+        "ltp": 5470.0,
+        "pct": -3.08,
+        "catalyst": null,
+        "headline": "Interglobe Aviation Ltd (INDIGO-NS) Share Price Today, Live Chart and News",
+        "source": "TechGraph",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE85TFN3MWZab1VyaWcyUkMzSGlLb1lGYWRvYlFaampXZGRPUkJ2Smszd3dSRUw3eDNNWjdyenlSRnlRRDUtQlRSRVBBbGdweWJTRGdYRmY3elEyVUZ6aWRqU0JZUQ?oc=5"
+      },
+      {
+        "symbol": "BSE",
+        "ltp": 3970.0,
+        "pct": -2.7,
+        "catalyst": null,
+        "headline": "National Stock Exchange of India Ltd. Share Price Live Today",
+        "source": "CNBC TV18",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXJPcG9QdzE2M2JHd3FPTGRJQktkZU9qZEtuNHY1cDA2d3NqNGJic2t6cUh2Nk1HSE14a1ZvdUlxWGN2VWpfVU4yX2NWZXhyd2NvT2hzbjdVSUFhVnlkcUM5NEplWjJtZ25XMmZUVnowY3RyRkNPVDhiSDNiTjNiVzU1SmNQM1Y4b2g5RFg0Ul9NVjlMel9faUpXcw?oc=5"
+      },
+      {
+        "symbol": "HCLTECH",
+        "ltp": 1395.0,
+        "pct": -2.69
+      },
+      {
+        "symbol": "TMPV",
+        "ltp": 262.85,
+        "pct": -2.59
+      }
+    ]
+  },
+  "global": {
+    "Dow Jones": {
+      "last": 50935.328125,
+      "change": 111.59765625,
+      "pct": 0.21957785314208308
+    },
+    "Nasdaq": {
+      "last": 24800.05078125,
+      "change": 320.83984375,
+      "pct": 1.3106625232699047
+    },
+    "S&P 500": {
+      "last": 7404.2001953125,
+      "change": 59.47021484375,
+      "pct": 0.8096991312396011
+    },
+    "FTSE 100": {
+      "last": 10855.419921875,
+      "change": 70.01953125,
+      "pct": 0.6492066007198316
+    },
+    "Nikkei 225": {
+      "last": 60632.73046875,
+      "change": 276.87890625,
+      "pct": 0.4587440970214544
+    },
+    "Hang Seng": {
+      "last": 22663.349609375,
+      "change": -137.541015625,
+      "pct": -0.6032265049953504
+    }
+  },
+  "fx_commodities": {
+    "USD/INR": {
+      "last": 92.9800033569336,
+      "change": 0.7107009887695312,
+      "pct": 0.7702464097254803
+    },
+    "Dollar Index": {
+      "last": 104.75199890136719,
+      "change": 0.0319976806640625,
+      "pct": 0.030555462462825644
+    },
+    "Brent Crude": {
+      "last": 96.0,
+      "change": 1.2099990844726562,
+      "pct": 1.2765049823672372
+    },
+    "Gold": {
+      "last": 3662.199951171875,
+      "change": 34.5,
+      "pct": 0.9510158079323866
+    },
+    "US 10Y Yield": {
+      "last": 5.053999900817871,
+      "change": 0.13100004196166992,
+      "pct": 2.6609800064488764
+    }
+  },
+  "fii_dii": {
+    "date": "2026-12-02",
+    "rows": [
+      {
+        "date": "2026-12-02",
+        "category": "DII",
+        "buy_value": 17077.29,
+        "sell_value": 14809.26,
+        "net_value": 2268.03
+      },
+      {
+        "date": "2026-12-02",
+        "category": "FII/FPI",
+        "buy_value": 18495.01,
+        "sell_value": 17206.61,
+        "net_value": 1288.4
+      }
+    ]
+  },
+  "catalyst_sectors": {
+    "top": [
+      {
+        "name": "NIFTY AUTO",
+        "pct": 0.08,
+        "catalyst": null,
+        "headline": "Investors Lose Rs 4 Lakh Crore In An Hour. Why Are Stock Markets Crashing Today",
+        "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtbkl6M0xIRFFvVnA4NXAyQzZfcWt5dHBsUmNadV83Y2djTnZ5THVGVmc0UFFnMk5GLXhiMzlLd3hKdWJJRGNuTGlyV0NSc24ycVk4?oc=5"
+      },
+      {
+        "name": "NIFTY PHARMA",
+        "pct": 0.03,
+        "catalyst": null,
+        "headline": "Divi's Labs gains 2%, hits record high; Laurus Labs, Sai Life also shine",
+        "source": "Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWVlc21kM3Fvbms4SjNSY2VnQVAxRnBvQUZIY2wxbG42MjQzdks2ZGswQTNaSEFFSzlMeTgzek9yZnJySEM1TGxBNFpQY2xfdlBxaGFYcS11NzlvSERqZXdQTmkxNVNfRlVyWWktbHZVaWdjcGtJeVUwLWFuajRGWUh6RTB6VHdzcDFPSlZCaThUWktZZExGTWRZdHVPbVZPSUJvWkVham9QYkZvWm5IZXU1TTdLS3hNZlhCdXdpRGJidXN6WUZKT0hManJRbEE10gHWAUFVX3lxTE40eHI2d0xrWFJmWXFaX1VKYnlEYUR4aWR3LVhKS3A4MmxnWXo3QTZKVWFxY2pkMlpfeG9oMW5OMUl2dEZvZFdJNG9WOWlzVzh1Mnd5OXFrQXhfV0xQclRDMDliZFYybU9DZXFfUjRBTzh6T2R2NnRVSGJzeEpQUV92elRlUFpUOXJQcGVvb2NMOENDbnR2UVpWanpDWGpZTDI0aWRrQXM0WXJXZXRvWC00QzlHbjhuTV91dDEwdDB1ekJXR0FLVmJkOEtTVXJlcGF3dGVEVmc?oc=5"
+      }
+    ],
+    "bottom": [
+      {
+        "name": "NIFTY IT",
+        "pct": -2.24,
+        "catalyst": null,
+        "headline": "India\u2019s Local Funds Cash Out at Record Pace as Foreigners Pile Into Stocks",
+        "source": "Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3c0MmZ2YUZiNUpPWjZLbDBTYUswb1JoSGVCbi1BNk1qZHFydU1RNTZsZkFfX0hYWklMcGFYOVBmdGFUQjZLQlBhM2dzWEdSTUhJV3NwVWUzTUh1QTJSYUF0T1VZNWdTMGZSUTJ1OEhtZGpvbFh6OFRPSXYyWjRBZ3NWQW5RTUI3ZU16dXFZV1otR0o5VUNNSG1adk52Qkw3SjVvMjZRMENlNWw5TXBObEVOaFpSeDU4Zk9icGI1QXRrY2ZOREpV?oc=5"
+      },
+      {
+        "name": "NIFTY FMCG",
+        "pct": -1.45,
+        "catalyst": null,
+        "headline": "Closing Bell: Sensex, Nifty Extend Losses for 2nd Day; IT, FMCG and Realty Stocks Fall",
+        "source": "Dalal Street Investment Journal",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWjZUVVNlMkpUZzNuS1Brd2JRdG5Td3BCMEVXaWJPTGQzc0RQLVJmWnc1WUstMXl6MHYwYWF2bXhnMi02SW5ta3dEMXpZXzc1Qmd2a1gxd1ZPMUgxQk8tUDlKYW9JaWlYcnpORlY0djhaVXdyd3FINUcwTWNjbkFrVGFvZDRWdWZqSXYyYnZWQ2hXdl91UEoyNXFwQ3VRRXU5Ym5wMWhjQXRHQVVYVVVjOFpBQTM0OGdGM3Q1MWxqYXR1djZmdERjRUprdw?oc=5"
+      }
+    ]
+  }
+}
