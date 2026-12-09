@@ -1,51 +1,55 @@
 {
-  "date": "2026-12-07",
-  "date_pretty": "Monday, 07 December 2026",
+  "date": "2026-12-08",
+  "date_pretty": "Tuesday, 08 December 2026",
   "mood": "Range-bound",
   "nifty": {
-    "last": 25977.25,
-    "change": 56.05,
-    "pct": 0.22,
+    "last": 25935.35,
+    "change": 14.15,
+    "pct": 0.05,
     "year_high": 26373.2,
     "year_low": 22179.9,
-    "advances": 27,
-    "declines": 23,
+    "advances": 28,
+    "declines": 22,
     "unchanged": 0
   },
   "banknifty": {
-    "last": 64542.55,
-    "change": 276.95,
-    "pct": 0.43,
+    "last": 64155.65,
+    "change": -109.95,
+    "pct": -0.17,
     "year_high": 65193.4,
     "year_low": 49954.85,
-    "advances": 10,
-    "declines": 4,
-    "unchanged": 0
+    "advances": 6,
+    "declines": 7,
+    "unchanged": 1,
+    "catalyst": null,
+    "headline": "Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs",
+    "source": "Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w4WmY1Qm5aZ1U2dnpVb2pMZmtvcGtUZXQ2U05YcmFFdmF4OGJCUTZnZmZsUDNKWU9CbFM4RkpzNGZGTDBPM0VTM1VkTXNMdHpGQzlZU3FIb0FyN1RWdks3R25INmljYURwT1JubmFDckZteVhvRlduZWdfQkY4ck9Yck9pUTM2SlN3UHlxQnVNQk9hQnJnREZTM25rbFNuRmF2OVU1OERPRFY2c0NBVVVoQnFtUS0xMzB4MllmTW9vYTBWVUlsdndTN1ZDSzYwalcxN9IB2gFBVV95cUxPMnNfa25pUHlNdlQ0OW9TR25Kd2tsSGo4bGZMZGdSOFYzai1SNG9MZUQxY2NZUl9XaGNoSHVFZk80WS1QTk9lVHBuOE1JbnE5SW0yYmxaVFRGTnlzR0tncWdlclFrS1F3bmNoeGRDOWdkVFczX3lyT2RHQmM2ZHdneFphZ3haUmt0Vm1vc3QweG50UkpaRU9iTEpNVXJmM0E0enFJUDYwRTkyOXZQT0c0WXM3SUJFbTdQeXN3dHlnRFBNdUxrcEtIWllpLW0wSmZkODdvZW81aWxNQQ?oc=5"
   },
   "sensex_proxy": {
-    "last": 25977.25,
-    "change": 56.05,
-    "pct": 0.22,
+    "last": 25935.35,
+    "change": 14.15,
+    "pct": 0.05,
     "year_high": 26373.2,
     "year_low": 22179.9,
-    "advances": 27,
-    "declines": 23,
+    "advances": 28,
+    "declines": 22,
     "unchanged": 0
   },
   "midcap": {
-    "last": 62716.35,
-    "change": 321.4,
-    "pct": 0.52,
+    "last": 62913.05,
+    "change": 518.1,
+    "pct": 0.82,
     "year_high": 64450.9,
     "year_low": 52032.85,
-    "advances": 71,
-    "declines": 28,
-    "unchanged": 1
+    "advances": 68,
+    "declines": 30,
+    "unchanged": 2
   },
   "vix": {
-    "last": 14.3,
-    "change": -0.66,
-    "pct": -4.41,
+    "last": 14.43,
+    "change": -0.53,
+    "pct": -3.59,
     "year_high": 28.91,
     "year_low": 8.72,
     "advances": null,
@@ -53,151 +57,151 @@
     "unchanged": null
   },
   "fii": {
-    "buy": 12305.21,
-    "sell": 11621.57,
-    "net": 683.64
+    "buy": 18907.62,
+    "sell": 29138.01,
+    "net": -10230.39
   },
   "dii": {
-    "buy": 16205.41,
-    "sell": 12860.81,
-    "net": 3344.6
+    "buy": 30565.22,
+    "sell": 15685.82,
+    "net": 14879.4
   },
   "global": {
     "Dow Jones": {
-      "last": 50420.6015625,
-      "change": -340.1875,
-      "pct": -0.670177722377678
+      "last": 50738.80078125,
+      "change": 318.19140625,
+      "pct": 0.6310740988540463
     },
     "Nasdaq": {
-      "last": 23826.03515625,
-      "change": -360.744140625,
-      "pct": -1.491493084701894
+      "last": 24026.10546875,
+      "change": 200.06640625,
+      "pct": 0.8396964586735953
     },
     "S&P 500": {
-      "last": 7222.5400390625,
-      "change": -74.52978515625,
-      "pct": -1.021365931142497
+      "last": 7257.080078125,
+      "change": 34.5400390625,
+      "pct": 0.4782256501963728
     },
     "FTSE 100": {
-      "last": 10976.900390625,
-      "change": 0.6005859375,
-      "pct": 0.005471661199009123
+      "last": 10951.7001953125,
+      "change": -25.2001953125,
+      "pct": -0.22957478355203653
     },
     "Nikkei 225": {
-      "last": 59599.28125,
-      "change": -24.078125,
-      "pct": -0.0403837107677229
+      "last": 59505.171875,
+      "change": -507.15625,
+      "pct": -0.8450867777428024
     },
     "Hang Seng": {
-      "last": 22584.44921875,
-      "change": 232.58984375,
-      "pct": 1.0405838720072924
+      "last": 22552.779296875,
+      "change": 200.919921875,
+      "pct": 0.8988957853757971
     }
   },
   "fx_commodities": {
     "USD/INR": {
-      "last": 92.55000305175781,
-      "change": -0.42299652099609375,
-      "pct": -0.4549670581135628
+      "last": 92.72730255126953,
+      "change": -0.245697021484375,
+      "pct": -0.2642670695938022
     },
     "Dollar Index": {
-      "last": 104.6989974975586,
-      "change": -0.2010040283203125,
-      "pct": -0.19161489551620708
+      "last": 104.76300048828125,
+      "change": 0.1230010986328125,
+      "pct": 0.11754692216194759
     },
     "Brent Crude": {
-      "last": 89.52999877929688,
-      "change": -2.0999984741210938,
-      "pct": -2.2918242246730616
+      "last": 90.56999969482422,
+      "change": 0.6800003051757812,
+      "pct": 0.7564804870318965
     },
     "Gold": {
-      "last": 3801.699951171875,
-      "change": 18.39990234375,
-      "pct": 0.4863453098162108
+      "last": 3774.0,
+      "change": -10.800048828125,
+      "pct": -0.2853532204817262
     },
     "US 10Y Yield": {
       "last": 5.004000186920166,
-      "change": -0.017999649047851562,
-      "pct": -0.35841596248045343
+      "change": 0.0,
+      "pct": 0.0
     }
   },
   "movers": {
     "gainers": [
       {
-        "symbol": "SHRIRAMFIN",
-        "ltp": 925.25,
-        "pct": 2.81,
+        "symbol": "TITAN",
+        "ltp": 4828.7,
+        "pct": 3.43,
+        "catalyst": null,
+        "headline": "Titan gains 4%, Kalyan Jewellers nears 52-week high; here's why",
+        "source": "Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTzB2dEZqQzhEdi1nSHdwYU0xNzlUT2N3MW9EMDNNbVVkWVBuOVB4b1pmR2F2UTdDVjdHNDdVMXlTbFU3eGk5U1U3NkFpbV9lal9HV25RNjFpRjN6U2VkRmtRUXNJRFdzZmlocGFOMld1ejFzVTNJWkhsY3ktbm5GNHk5a3J6RVd5VDBhT1BlbHlVSHNMUElYUF9DSGhLMDdFQlRrdDNISHNRd0dQdkhVSURnS0pVempYN0wyNTJ3NWVhQzlYWEHSAcsBQVVfeXFMTklkRDd1T0d2RXQyTUJQNkgtRTFuQzFxT0FtRGZkZjFIeFI0dHZRMzNrYlhwQnQyXzB5S1ZIZENfdm9IbmVZeV81VWtQMWNVLTlYOVh5ZzhQZ0VWTURIcUtFdl82YmxOWXVRZkI4OEtMbHVUWk0weERpc1lGclVHUl9yUmtkMmhOOTBPcjJnRGZSYTZ1ekwxWVpnLXlnaHJCQ2xMbElsMjNUYnVwMVhWQlpXbjBNX2RteDI2VFduR2otakZzQVdiZy1OTU0?oc=5"
+      },
+      {
+        "symbol": "HCLTECH",
+        "ltp": 1555.0,
+        "pct": 2.84,
+        "catalyst": null,
+        "headline": "HCL Technologies Limited outpaces TCS in IT rally, gains 5.09%",
+        "source": "Multibagg AI",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRzZqZmlWWTZ0ZmstWGNDV3JIWkpabmVlRU94VmM2UmhnTXREbTFjWFNXVUtvbFRnUVJiWnQyTmt1OXA1c04wdlpTbExkak1aWGd3bkwySkUtd0FYY2lfN0xjaVQ3Vmp4aEZBT2hzQk9WSDZhTHM2ZW9mVE8wUy1ITXhsT3ZZd0VGMlV4SWJBc2VWV1JwQU80aTBHX0FBN09WY2l0bA?oc=5"
+      },
+      {
+        "symbol": "ULTRACEMCO",
+        "ltp": 12307.0,
+        "pct": 1.96,
         "catalyst": null,
         "headline": null,
         "source": null,
         "link": null
       },
       {
-        "symbol": "TITAN",
-        "ltp": 4786.3,
-        "pct": 2.53,
-        "catalyst": null,
-        "headline": "Fibe IPO Opens on 10 December at \u20b9170-179 per Share; Check Issue Size, Lot Size and Listing Schedule",
-        "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRk94b1AtNUVGbmhPWUxrOGZoZW10MC0zVEl1SkdiQ2YzWjFBMWpwU21LVDZVRjVZLUtwcHpONUNaVzhyT2o4TF9oNENQbGxVckUwZVdvOGtPazlJYml0dUxSU1hDejR4X2FmSzJ5bjRpYVFEbmdCZTREMDJURWRBd1RYSGw3VXJ2UWtBQTVmSnQ2VzN4Ny10bXpmMmdOWE1YU0x6Nk0yLUx3YlZkS1BrV2JGMEdub0hiTFUybE0tVTlsVERJaFVLTG1xU1d3X05ZUVJJbQ?oc=5"
+        "symbol": "BAJAJFINSV",
+        "ltp": 1834.3,
+        "pct": 1.95
       },
       {
-        "symbol": "ASIANPAINT",
-        "ltp": 2595.1,
-        "pct": 1.65,
-        "catalyst": null,
-        "headline": "IndiGo, Asian Paints, Indian Oil shares in focus: Oil-sensitive stocks likely to gain from 4.6% pullback in crude prices",
-        "source": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOY1A3TWZjaUFqWEdRbi1OZnFRY3IxM0VWU2hIZ2ZzUGZNTzZkRE1xRFVkVS1vVWlwUVVHRjFWNXc4ZE9peDhFSFV4RTJNeV9CY196M2wxRjJnY05mdk5zcDZnMmNYU1dUNkZsLTVVY2R5MThkWjJkbWVBaU10VlZRVVk2ZWxISjlmUnRZYmIzaGNzV1lGVTNNMGF6SzU0aUdnUmd2NGplOWdQbWFUeG9LLUFiTXpGbVpDcTVVVXZqcDczZXlaTGpPQUpGUnYtcmRGSldESV8xZTFoZTAtNmdKbE5ha3F5ZGFfSUNaaXJha1NDZFhFazVVcjBVSHllWkxsejhtRkxGb2lwNEQyZTVxRy11UUZJUQ?oc=5"
-      },
-      {
-        "symbol": "TATACONSUM",
-        "ltp": 1156.0,
-        "pct": 1.64
-      },
-      {
-        "symbol": "EICHERMOT",
-        "ltp": 8234.0,
-        "pct": 1.53
+        "symbol": "TATASTEEL",
+        "ltp": 165.6,
+        "pct": 1.91
       }
     ],
     "losers": [
       {
         "symbol": "BEL",
-        "ltp": 403.4,
-        "pct": -4.16,
+        "ltp": 409.25,
+        "pct": -2.77,
         "catalyst": null,
-        "headline": "BEML, Bharat Forge, Data Patterns in focus after \u20b915,000 crore AMCA project win; other key updates",
-        "source": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOG54cUFVSi1QeEU2MXdhbE9HejVtdFBBV1IwSFNJbEdvU25KN2Iyd25ETDZFbnlwNUlQV04wTW1nYlA3NWs5MHRQMV84NWdJcXJOa21YOTFjVHVtTFlJWjhEQmV1X2RyRVFmazNyUXZLX2NadW9RRnpDcHlKdF93akZaZTZHX1F2YUtZY0Q2TXBEbHZ0by1TRVkxR2xqdTIxU0N1aXpleGNoU2tSRkNIQl96aUM0SXpsSXhUQzk0b0VpbDVVYXJHZkx2Qi16LUtGTV8tOGhrWTl5NFgwMC00eVhDUTJFbEFn?oc=5"
-      },
-      {
-        "symbol": "MAXHEALTH",
-        "ltp": 1062.6,
-        "pct": -2.4,
-        "catalyst": null,
-        "headline": null,
-        "source": null,
-        "link": null
-      },
-      {
-        "symbol": "TECHM",
-        "ltp": 940.4,
-        "pct": -2.35,
-        "catalyst": null,
-        "headline": "JP Morgan Adjusts Tech Mahindra's Price Target to 950 Indian Rupees",
-        "source": "www.marketscreener.com",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHR6cjVTNi12dllUSldBMk9CaFhVMHg0TEFqMHMwY2NsR1VpNXlSQk1mbDMwa3BrdFBBTXhSeVNoSTlJZms4blMxT1FaRWRXd1BIdUlJM1JTS2d3c3NhWGdQZjVsNWR2NzQ5bm04ZXZyWVloTllzd3F5VDJLalRGTV8zU09QODVXalBoclBSVnlQTkhNcXc3N01TWHYzXzJoN3pFUlNQRTV6djhiR21BcVB0OWt5MEZXY2VKOQ?oc=5"
+        "headline": "Data Patterns Share Price Surges Nearly 14% on \u20b915,000 Crore AMCA Project Buzz as BEL Shares Slide",
+        "source": "Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVlJ1bUdBdlhDYXAzQ2dwakxIYjdtYUVFU1JvNnlWRlZUMjM0dHBqN2tLMk9OY2luWnVwS1BLaHVsNm9KT2xESFBSUXdFVHdoMm9zLXNmSk5OUHFlWUh2eTVQT2dTaWJ0LXJxOU9GajBwNXdOc2FPUDRWMnRFS0c5dm5jR3Z5V1BiV3g3RzRlemVjRUx1ckh5c05nX0dkTFdEb28tX1U3MXhVUXJQRFkwRHdDQjRTYlNrSGVMZUU4TjJGRjlKOEU4VjROZ3dwNGd1NTlWeHVMcGo2RUpUSFJhVG1R?oc=5"
       },
       {
         "symbol": "NTPC",
-        "ltp": 323.0,
-        "pct": -1.75
+        "ltp": 322.5,
+        "pct": -1.9,
+        "catalyst": null,
+        "headline": "Titan Company, HCL Tech, BEL, NTPC top gainers and losers on Nifty and Sensex on Tuesday",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMUxWZTJxaXVZcFl2blo1bDlJUWF6Z0Y3ZUxrQTBnUUpYZW9lQXVib3VIRm50X0hIbVpOaFNXSnpIeDRiNnVzazltUHJkbExKY3I5LXFIQktEaE9Lb0NnRW50TWxidXR3NTBaaXBZS3dKSnBwTmFabVQxX19oRzBSWGVEX1JMX3ZPWTV6akRFQTl4TVp5TVdybkZXVmNCMW9PN3huaEl0b0s3bHRPaGZQeU5EaHlYMGJ3aW5rWDFXd3h5QkFXY3RWeVVYSjdYRFY5dVdkZmxjbFVfSXNTNmkxWGpscDNmYjVIY1o4S2g1M1LSAfYBQVVfeXFMTnd5YVNWTUVnZ25RMVVRLWJhQUtjVTE1VDlxNjNBTkZnNVhfZXkyUTVkSTRpb3VhQ203ZU9iSmFMaUNHRmZkaDFaYWdUMGxzcktrX3lfRzNHSGlVUXNIYlp0UUU4Z2lMZDBCeXpjSS15Z3lNTXlIZHZRSlEwQUZBclZIWHBjeEg4QUtCMm1EVjQteEw0Q045WDJYSlhmaUFmWm84UWpVb05wa2lDRmE2eUNFdWYtdF94MTA0VE1paEJYMno0VWVMTnFxZ1RycjQ0WERXdGVBZFhWc0g0clNBalBGVGlUSVBza1FiNjVZS1hBd3NUUVdB?oc=5"
+      },
+      {
+        "symbol": "AXISBANK",
+        "ltp": 1427.0,
+        "pct": -1.86,
+        "catalyst": null,
+        "headline": "REG - Axis Bank Ltd Axis Bank Ltd (AXBA) - Updates",
+        "source": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1pySTZCeWNmYmxNZ2htYTN5aFhzbFQzQm11b3NhYWlLUHctSWpwNl80RldKV2FfV1VEU0JOMzl4Y2JvNUtLdWJFUWpOSUkyeVpDVzVTQ0JidktVc3NrUXVHZ0hVVWY4UGZ1WDRKVkdJUFZuRnZaNFZLdzA1TGFlS3d3eEhRRERfMFEzX2lxTEhNMWdlMWp3cE1EX1dSaE5YMTQwZ2ZybGpOenRwNVB4dUNzWVJsSXNSanN0Rw?oc=5"
       },
       {
         "symbol": "ADANIENT",
-        "ltp": 2584.4,
-        "pct": -1.13
+        "ltp": 2566.8,
+        "pct": -1.8
+      },
+      {
+        "symbol": "MAXHEALTH",
+        "ltp": 1072.2,
+        "pct": -1.52
       }
     ]
   },
@@ -205,37 +209,37 @@
     "top": [
       {
         "name": "NIFTY REALTY",
-        "pct": 1.4,
+        "pct": 2.0,
         "catalyst": null,
-        "headline": "Sensex, Nifty trade flat as IT stocks slide; realty and PSU banks support market",
-        "source": "India Today",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTks4NXZyMFJSU3VXNkI2UFJReW54MGFQWjg3dFFqMU83alJfNXpoNlB6aWdCd2NNV1QxR3pqXzFGWjVRRzVLYTdvbktFbWl5SUxILXNnVkVTaHcyeGZyTUhZRGhleGJnVUl6NXJXYmhBX05QbUpoZXZKUHBLZ09NdExjR0toYkVibExhZ2xnbUdlNU1PaUVESWJ5eTExNjFXenFtUXFYa1NRZFMyaWxJODRoZ0tEXy1vbTNNUjRFMFZjSXhySTdKTjdNTzZKc0loNWN6VTloODB2Y03SAeABQVVfeXFMT1A5N2dsVnBqUFdqUzA5Y0RTVVpPM2J2RVhmUFBvSEdMQzJWNDZYUWlLZHl2bHdVSzdjUlFsdlFETFlfcTd6bnAtU045dk02WkVDVU8yOWV5NUF2NHBLTEdCbWpNUGRhMGVlZ25EX2dvY2VIVVJKQnhyLW04OGRJbHdoeF92NlY0VE9pVHVvOFhWR3ZGb3VRaUVkZWlNNVdrbV9pTjlCNExFODZoMHphN2JSczR4eE5NbEo4emlza2ExbTFtQVFwak9LN2YtY0JrcUF3dUJkZ2U4M3M1akhraTY?oc=5"
+        "headline": "Top 45 Real Estate Shares To Watch In December 2026",
+        "source": "Samco",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLdUphN3JOelNWNU0wOGJ2b3VTQXlrX3RUVHd3Z0pmV1lfb3pnZ091azhqSW5ycldqc2RQb3ZEOC1kRGg3VVBvWE9keFBvV0l3cXlTMWctQnF6ZTE3cWhMNi1NQmxOTGQyZjlGVHZodGZlS0l0c1J3X0ZaVQ?oc=5"
       },
       {
         "name": "NIFTY AUTO",
-        "pct": 1.33,
+        "pct": 1.02,
         "catalyst": null,
-        "headline": "Sensex, Nifty trade flat as IT stocks slide; realty and PSU banks support market",
-        "source": "India Today",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTks4NXZyMFJSU3VXNkI2UFJReW54MGFQWjg3dFFqMU83alJfNXpoNlB6aWdCd2NNV1QxR3pqXzFGWjVRRzVLYTdvbktFbWl5SUxILXNnVkVTaHcyeGZyTUhZRGhleGJnVUl6NXJXYmhBX05QbUpoZXZKUHBLZ09NdExjR0toYkVibExhZ2xnbUdlNU1PaUVESWJ5eTExNjFXenFtUXFYa1NRZFMyaWxJODRoZ0tEXy1vbTNNUjRFMFZjSXhySTdKTjdNTzZKc0loNWN6VTloODB2Y03SAeABQVVfeXFMT1A5N2dsVnBqUFdqUzA5Y0RTVVpPM2J2RVhmUFBvSEdMQzJWNDZYUWlLZHl2bHdVSzdjUlFsdlFETFlfcTd6bnAtU045dk02WkVDVU8yOWV5NUF2NHBLTEdCbWpNUGRhMGVlZ25EX2dvY2VIVVJKQnhyLW04OGRJbHdoeF92NlY0VE9pVHVvOFhWR3ZGb3VRaUVkZWlNNVdrbV9pTjlCNExFODZoMHphN2JSczR4eE5NbEo4emlza2ExbTFtQVFwak9LN2YtY0JrcUF3dUJkZ2U4M3M1akhraTY?oc=5"
+        "headline": "Sharda Motor Strengthens Auto Components Business | Vikran Engineering Expands Renewable Energy Portfolio | Top Buzzing Stocks Today",
+        "source": "Equitymaster",
+        "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNWkRkMzBvRkdfMlRQUTJTbjVxa1ZYbzF2TFZWcmh2M2U4RmFKODV1ZlIxM0ZtVXJsX3FFc1o1NU00ckJ4alE2T1hOd2k1RTRxQWc0cHE4Tmg2aUFBZnVNSGRGNW5BLXA4ckVqX25PM1ZvLVQwX244ZU1sZTBaRzZDaDMzZmZPMDhONk5Xcm1KTzY5SEExSk4yWEw4eE53aWRmYUhjT25JcU8zRU1OUGdlQV9Kb2ZQVkZaTTVyUzlOMzJyMGlJZkFtYm85dTV5bmVYdmlsU2c5UU1FZHdVZ0otUFF5QmxUTlIzUlBVQy1wUjE4dnFYUWVaS2tUdU1SVWVmYjc3aTR6UnRhQmtPQ1F0dDZGZjhPMWJST3NYU25pMzNRcmRqQWVncW1sNml1dkd3TXdsb082Mkk1S0N3NTM5MkpKSVp2UDRrd0hfZDlsS3ZpNGxLNU1CaWp3M2EyUWhKOUJCVjlmMG1RNGdCbFdUaGxyUjNEdW9QSndzclNXVQ?oc=5"
       }
     ],
     "bottom": [
       {
-        "name": "NIFTY IT",
-        "pct": -0.58,
+        "name": "NIFTY PSU BANK",
+        "pct": -0.34,
         "catalyst": null,
-        "headline": "Indian stocks set for modest 2027 gains as macro support fades, Nomura says",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0xWVWZTaENHSDRidGpsQzFkbHdzWkViay1neGxBRkhMb2RDWG45WjVtYXBMRXF4YU1fUWlvekpOcEY0eUp0UWhxeFlZaVh6TjIyYTNVQmc2NV96NTc3Q1lqc3ZZUVBNM05ETTluSnFJMVpXQmpHbm1KOWJxdVBhSkFTcWZtNDNxbUJGM19HeVdtT3ctMXFoeEY4d2hOSnZpdDg4b2pIbWRBakpHRzR1VUlpVzNPa28?oc=5"
+        "headline": "Singareni Pensioners Stage Protest, Demand \u20b915,000 Minimum Pension; Nationwide Agitation Planned in March",
+        "source": "Indian PSU",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11NV80czkteXFNWGlmYUZrMUFwOFQ0QnpnVTlaMFN3QTg3Qmp3NjVqd1Nnck1lUGF1S2NnOG52bUYyenhfYlZMLTBWdG5CNThpRFdOaFdFV0pUVmhRQU5CdEIzWlAxRHdyTWZfLS1EcVNLclV0TXpabTJEY18?oc=5"
       },
       {
-        "name": "NIFTY ENERGY",
-        "pct": -0.32,
+        "name": "NIFTY BANK",
+        "pct": -0.17,
         "catalyst": null,
-        "headline": "Indian Green Energy Stocks Record Mixed Performance Amid Positive Broader Market Sentiment (07 December 2026)",
-        "source": "SolarQuarter",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN01EX0JyX29JNmlieC13RnB4YWZTY1JGRDQzUEJkSUs4TTBsMEtKb1Q2SF93bThSeEhyNDIwcmVOMUZCd01rTFpkTFJkZ0JkTWxmakJKcWk5OF9HQlpQTVh1Slp3SG5vN2R3WWNsWEltYWZLQTB1cUpvX1ZuTzBPbk16SF9uMEViYmJWYlJfNTA3ZzIwcVJNQkRqaWRhUnd6R1lvNnZHWmZSemtydXlGcDdkbWNEVkJmWDFLczkxM1h3Wml6OGFHTGYxNk1yeTQ1U0k0US1iTEpaU2xM?oc=5"
+        "headline": "Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs",
+        "source": "Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w4WmY1Qm5aZ1U2dnpVb2pMZmtvcGtUZXQ2U05YcmFFdmF4OGJCUTZnZmZsUDNKWU9CbFM4RkpzNGZGTDBPM0VTM1VkTXNMdHpGQzlZU3FIb0FyN1RWdks3R25INmljYURwT1JubmFDckZteVhvRlduZWdfQkY4ck9Yck9pUTM2SlN3UHlxQnVNQk9hQnJnREZTM25rbFNuRmF2OVU1OERPRFY2c0NBVVVoQnFtUS0xMzB4MllmTW9vYTBWVUlsdndTN1ZDSzYwalcxN9IB2gFBVV95cUxPMnNfa25pUHlNdlQ0OW9TR25Kd2tsSGo4bGZMZGdSOFYzai1SNG9MZUQxY2NZUl9XaGNoSHVFZk80WS1QTk9lVHBuOE1JbnE5SW0yYmxaVFRGTnlzR0tncWdlclFrS1F3bmNoeGRDOWdkVFczX3lyT2RHQmM2ZHdneFphZ3haUmt0Vm1vc3QweG50UkpaRU9iTEpNVXJmM0E0enFJUDYwRTkyOXZQT0c0WXM3SUJFbTdQeXN3dHlnRFBNdUxrcEtIWllpLW0wSmZkODdvZW81aWxNQQ?oc=5"
       }
     ]
   }
