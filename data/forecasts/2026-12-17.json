@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-17",
+  "forecast_for": "2026-12-18",
+  "symbols": {
+    "NIFTY 50": {
+      "close": 25660.25,
+      "today_open": 25596.2,
+      "today_high": 25679.65,
+      "today_low": 25455.9,
+      "today_date": "2026-12-17",
+      "chg": -6.450000000000728,
+      "chg_pct": -0.02512983749372033,
+      "atr14": 304.51071428571413,
+      "rsi14": 51.270689118302215,
+      "macd_hist": -104.13495007062573,
+      "ema20": 25610.070179983362,
+      "ema50": 24872.853500969704,
+      "ret_std20": 0.010115065804251902,
+      "bias": "neutral",
+      "tomorrow": {
+        "tight": {
+          "low": 25507.994642857142,
+          "high": 25812.505357142858
+        },
+        "normal": {
+          "low": 25355.739285714284,
+          "high": 25964.760714285716
+        },
+        "wide": {
+          "low": 25203.48392857143,
+          "high": 26117.01607142857
+        }
+      },
+      "pivot": {
+        "P": 25598.600000000002,
+        "R1": 25741.300000000003,
+        "S1": 25517.550000000003,
+        "R2": 25822.350000000002,
+        "S2": 25374.850000000002,
+        "R3": 25965.050000000003,
+        "S3": 25293.800000000003
+      },
+      "candles": {
+        "today": {
+          "color": "green",
+          "body_pct": 29,
+          "notes": [
+            "hammer"
+          ]
+        },
+        "yesterday": {
+          "color": "red",
+          "body_pct": 51,
+          "notes": []
+        }
+      },
+      "ma_stack": "bullish stack (price > EMA20 > EMA50)"
+    },
+    "SENSEX": {
+      "close": 83586.55,
+      "today_open": 83407.57,
+      "today_high": 83669.79,
+      "today_low": 82946.72,
+      "today_date": "2026-12-17",
+      "chg": 49.229999999995925,
+      "chg_pct": 0.05893174451849781,
+      "atr14": 1024.2657142857133,
+      "rsi14": 51.72253823102873,
+      "macd_hist": -366.7643303353075,
+      "ema20": 83361.77945853554,
+      "ema50": 80631.9991177494,
+      "ret_std20": 0.01018283890038804,
+      "bias": "neutral",
+      "tomorrow": {
+        "tight": {
+          "low": 83074.41714285714,
+          "high": 84098.68285714286
+        },
+        "normal": {
+          "low": 82562.2842857143,
+          "high": 84610.81571428571
+        },
+        "wide": {
+          "low": 82050.15142857144,
+          "high": 85122.94857142857
+        }
+      },
+      "pivot": {
+        "P": 83401.02,
+        "R1": 83855.32,
+        "S1": 83132.25000000001,
+        "R2": 84124.09,
+        "S2": 82677.95000000001,
+        "R3": 84578.39,
+        "S3": 82409.18000000002
+      },
+      "candles": {
+        "today": {
+          "color": "green",
+          "body_pct": 25,
+          "notes": [
+            "hammer"
+          ]
+        },
+        "yesterday": {
+          "color": "red",
+          "body_pct": 66,
+          "notes": []
+        }
+      },
+      "ma_stack": "bullish stack (price > EMA20 > EMA50)"
+    },
+    "BANK NIFTY": {
+      "close": 63579.75,
+      "today_open": 63194.75,
+      "today_high": 63702.7,
+      "today_low": 62860.15,
+      "today_date": "2026-12-17",
+      "chg": 328.8000000000029,
+      "chg_pct": 0.5198340894484677,
+      "atr14": 966.9357142857136,
+      "rsi14": 53.722188067722605,
+      "macd_hist": -334.18659652070755,
+      "ema20": 63211.06346631288,
+      "ema50": 60857.91017609903,
+      "ret_std20": 0.014110503927008683,
+      "bias": "neutral",
+      "tomorrow": {
+        "tight": {
+          "low": 63096.28214285714,
+          "high": 64063.21785714286
+        },
+        "normal": {
+          "low": 62612.81428571429,
+          "high": 64546.68571428571
+        },
+        "wide": {
+          "low": 62129.34642857143,
+          "high": 65030.15357142857
+        }
+      },
+      "pivot": {
+        "P": 63380.86666666667,
+        "R1": 63901.583333333336,
+        "S1": 63059.03333333334,
+        "R2": 64223.416666666664,
+        "S2": 62538.31666666667,
+        "R3": 64744.13333333333,
+        "S3": 62216.483333333344
+      },
+      "candles": {
+        "today": {
+          "color": "green",
+          "body_pct": 46,
+          "notes": []
+        },
+        "yesterday": {
+          "color": "red",
+          "body_pct": 54,
+          "notes": []
+        }
+      },
+      "ma_stack": "bullish stack (price > EMA20 > EMA50)"
+    }
+  },
+  "backtest": {
+    "NIFTY 50": {
+      "prev_date": "2026-12-16",
+      "prev_forecast": {
+        "tight": {
+          "low": 25571.39642857143,
+          "high": 25882.60357142857
+        },
+        "normal": {
+          "low": 25415.792857142857,
+          "high": 26038.207142857143
+        },
+        "wide": {
+          "low": 25260.189285714285,
+          "high": 26193.810714285715
+        }
+      },
+      "actual_high_today": 25679.65,
+      "actual_low_today": 25455.9,
+      "actual_close": 25660.25,
+      "inside_tight": false,
+      "inside_normal": true,
+      "inside_wide": true,
+      "verdict": "HIT \u2014 normal band \u2713"
+    },
+    "SENSEX": {
+      "prev_date": "2026-12-16",
+      "prev_forecast": {
+        "tight": {
+          "low": 83248.6875,
+          "high": 84291.95250000001
+        },
+        "normal": {
+          "low": 82727.05500000001,
+          "high": 84813.585
+        },
+        "wide": {
+          "low": 82205.42250000002,
+          "high": 85335.2175
+        }
+      },
+      "actual_high_today": 83669.79,
+      "actual_low_today": 82946.72,
+      "actual_close": 83586.55,
+      "inside_tight": false,
+      "inside_normal": true,
+      "inside_wide": true,
+      "verdict": "HIT \u2014 normal band \u2713"
+    },
+    "BANK NIFTY": {
+      "prev_date": "2026-12-16",
+      "prev_forecast": {
+        "tight": {
+          "low": 62853.58928571428,
+          "high": 63829.91071428572
+        },
+        "normal": {
+          "low": 62365.42857142857,
+          "high": 64318.07142857143
+        },
+        "wide": {
+          "low": 61877.267857142855,
+          "high": 64806.232142857145
+        }
+      },
+      "actual_high_today": 63702.7,
+      "actual_low_today": 62860.15,
+      "actual_close": 63579.75,
+      "inside_tight": true,
+      "inside_normal": true,
+      "inside_wide": true,
+      "verdict": "HIT \u2014 tight band \u2713"
+    }
+  },
+  "oi": {
+    "NIFTY 50": {
+      "expiry": "22-12-2026",
+      "resistance_strike": 26000,
+      "resistance_oi": 13193050,
+      "support_strike": 25500,
+      "support_oi": 8462740,
+      "pcr": 0.8,
+      "pcr_read": "bearish"
+    },
+    "SENSEX": {
+      "expiry": "24-12-2026",
+      "resistance_strike": 83500,
+      "resistance_oi": 305080,
+      "support_strike": 83500,
+      "support_oi": 327500,
+      "pcr": 0.95,
+      "pcr_read": "neutral"
+    },
+    "BANK NIFTY": {
+      "expiry": "29-12-2026",
+      "resistance_strike": 66000,
+      "resistance_oi": 1935090,
+      "support_strike": 65000,
+      "support_oi": 837030,
+      "pcr": 0.8,
+      "pcr_read": "bearish"
+    }
+  }
+}
