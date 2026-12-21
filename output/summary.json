@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-18",
-  "date_pretty": "Friday, 18 December 2026",
-  "mood": "Range-bound",
+  "date": "2026-12-21",
+  "date_pretty": "Monday, 21 December 2026",
+  "mood": "Risk-Off",
   "nifty": {
-    "last": 25728.55,
-    "change": 68.3,
-    "pct": 0.27,
+    "last": 25562.55,
+    "change": -166.0,
+    "pct": -0.65,
     "year_high": 26373.2,
     "year_low": 22179.9,
-    "advances": 32,
-    "declines": 18,
+    "advances": 12,
+    "declines": 38,
     "unchanged": 0
   },
   "banknifty": {
-    "last": 63909.6,
-    "change": 329.85,
-    "pct": 0.52,
+    "last": 62906.95,
+    "change": -1002.65,
+    "pct": -1.57,
     "year_high": 65193.4,
     "year_low": 49954.85,
-    "advances": 9,
-    "declines": 5,
+    "advances": 1,
+    "declines": 13,
     "unchanged": 0
   },
   "sensex_proxy": {
-    "last": 25728.55,
-    "change": 68.3,
-    "pct": 0.27,
+    "last": 25562.55,
+    "change": -166.0,
+    "pct": -0.65,
     "year_high": 26373.2,
     "year_low": 22179.9,
-    "advances": 32,
-    "declines": 18,
+    "advances": 12,
+    "declines": 38,
     "unchanged": 0
   },
   "midcap": {
-    "last": 62459.7,
-    "change": 352.95,
-    "pct": 0.57,
+    "last": 61653.45,
+    "change": -806.25,
+    "pct": -1.29,
     "year_high": 64450.9,
     "year_low": 52032.85,
-    "advances": 55,
-    "declines": 44,
+    "advances": 18,
+    "declines": 81,
     "unchanged": 1
   },
   "vix": {
-    "last": 13.39,
-    "change": -0.77,
-    "pct": -5.43,
+    "last": 13.62,
+    "change": 0.23,
+    "pct": 1.66,
     "year_high": 28.91,
     "year_low": 8.72,
     "advances": null,
@@ -53,189 +53,189 @@
     "unchanged": null
   },
   "fii": {
-    "buy": 34773.36,
-    "sell": 30647.19,
-    "net": 4126.17
+    "buy": 13769.35,
+    "sell": 23199.02,
+    "net": -9429.67
   },
   "dii": {
-    "buy": 22763.41,
-    "sell": 22914.2,
-    "net": -150.79
+    "buy": 21493.93,
+    "sell": 13839.29,
+    "net": 7654.64
   },
   "global": {
     "Dow Jones": {
-      "last": 49682.12109375,
-      "change": 708.33203125,
-      "pct": 1.4463492509146714
+      "last": 49799.828125,
+      "change": 225.19921875,
+      "pct": 0.45426304486488767
     },
     "Nasdaq": {
-      "last": 24822.556640625,
-      "change": 402.376953125,
-      "pct": 1.6477231464884157
+      "last": 25017.283203125,
+      "change": 129.103515625,
+      "pct": 0.5187342635984012
     },
     "S&P 500": {
-      "last": 7302.5400390625,
-      "change": 105.93994140625,
-      "pct": 1.4720832055230073
+      "last": 7349.16015625,
+      "change": 47.830078125,
+      "pct": 0.655087191144807
     },
     "FTSE 100": {
-      "last": 10684.83984375,
-      "change": 88.5400390625,
-      "pct": 0.8355750657727938
+      "last": 10753.4501953125,
+      "change": 68.650390625,
+      "pct": 0.6425051650933372
     },
     "Nikkei 225": {
-      "last": 59765.9609375,
-      "change": 1732.8515625,
-      "pct": 2.985970562601791
+      "last": 60482.3515625,
+      "change": 716.390625,
+      "pct": 1.1986599291010522
     },
     "Hang Seng": {
-      "last": 21872.669921875,
-      "change": -84.140625,
-      "pct": -0.3832096871281485
+      "last": 22006.640625,
+      "change": 133.970703125,
+      "pct": 0.612502742479623
     }
   },
   "fx_commodities": {
     "USD/INR": {
-      "last": 92.29499816894531,
-      "change": 0.199798583984375,
-      "pct": 0.21694788098054343
+      "last": 92.36000061035156,
+      "change": 0.06490325927734375,
+      "pct": 0.07032145925418253
     },
     "Dollar Index": {
-      "last": 106.29199981689453,
-      "change": 0.24199676513671875,
-      "pct": 0.2281911911106801
+      "last": 106.13700103759766,
+      "change": -0.1529998779296875,
+      "pct": -0.14394569255040485
     },
     "Brent Crude": {
-      "last": 87.91000366210938,
-      "change": -1.75,
-      "pct": -1.951817899311057
+      "last": 88.7300033569336,
+      "change": -1.2899932861328125,
+      "pct": -1.4330074808241746
     },
     "Gold": {
-      "last": 3672.199951171875,
-      "change": -62.400146484375,
-      "pct": -1.6708655505990027
+      "last": 3634.60009765625,
+      "change": -43.2998046875,
+      "pct": -1.1772969857039095
     },
     "US 10Y Yield": {
-      "last": 4.979000091552734,
-      "change": 0.007999897003173828,
-      "pct": 0.16093133554782985
+      "last": 5.009999752044678,
+      "change": 0.03099966049194336,
+      "pct": 0.6226081526798267
     }
   },
   "movers": {
     "gainers": [
       {
-        "symbol": "BSE",
-        "ltp": 4317.1,
-        "pct": 9.21,
+        "symbol": "TITAN",
+        "ltp": 4742.0,
+        "pct": 1.7,
         "catalyst": null,
-        "headline": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONUFuODlTd0N2a1JFS3VQdWVLOXhNUUFxRVZmTVR5N2lhRlctYzFaYWx2T01RWnBmSEhKV3h4Tl8tSWZqWjYtTUFUdmpuanBtLXN0emZGNVdxSkxONmV5eHRLdzBSNU9BcjJhX0RWWVAxU2MxYlVBVEFkUkRwYThFYjdqSmdUd2RlaFpFLWFRdEo4REtEZl9oZmhHMHpPZ2ZTTUVjckRmNGVvMEdTMDVMYVZpR251UERDRlV1aDZKQndqb0FraU9hNVRpdXNxeGppdlNyM09tQmhZeUVMOXBvMGFpeC1ieDl2bUJ3QWhGVHMwa0hacnNwOHFIMC1jcU9wZEV5M2ZXU2VCeTc3TW1rRdIBlgJBVV95cUxQX05MOHp0cVJMQnE3QkIxMmJHYll2cHBTcWM1cl9OdVdLYWtvNzdmZkRZU0FUZ2V4eFBBODdXUjJNLVJPUDY1VldiVy1LandKN2l3SlNZcGRud2Y1MGVJVmhaS1REUU5DNF9SMDhoelg4NVB1RHc4Y09kN2otVElLRENGeUJkd3lQZ1hmdmRJQ3FUSmg1WnU0S1A5czZYVEotenZGd0NFVXJpNHh5Zk5KUTFYS3FGSEtuaEZCY0hQZ3FWa0wxY2ZoenllMkpuM2FQUzl2TFZEWmJQS295bEZEOEhwWXE2TzZsUkJ1bzRxc3dzZmFjeWlqQnBpMF9zZDY4MDRxUWJ6OFh1V1NTRWFxSDRZWmt4QQ?oc=5"
+        "headline": "Titan Company, Trent, Adani Enterprises, Dr Reddy's Labs top gainers and losers on Nifty and Sensex on Mon",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORzV2Rkp3RnlfSnF1UldyWnZ1SWo4Vk95U2xlX0IzVFRoX2hsV2tQR3FiQzBYNURrVFhTdUJMQ18xNkpkVXJaYjNVU25tVE5NVkNfU2xRZUptdUpTSUdfdUtIZl9qazUtT1NfQWpwQlEySHZWaGRuVzdrX0lQY1hOQVNCbF96dmtISjBfNmZhWVlKNV9nLTVuelVSYm1pS1E2RV9ESmFtell5TmdjRm9qTy1NU1FfVDdPTVdVUkJBeUVuclNnUWN0eTFsQVZhUVhDY3pxN1FOQ1ZubTdNMUJZcnhCX1ctSGVKaHJ0bUVjeFpyS1BYbHJheDBibXozZVQyMDJ3a05CUlhDZFnSAZACQVVfeXFMTkt3eGNqeU1RZ2ZLUE41UXhaT1ExZW92SEVtemY1azhPTWFoX2pzYlVveUV2RnNNTlRrZGQxS1A0ekV3aEwxWmtRSnlCai1QX1JkUW1pQjJGdVp5UGZHd2FUTFJRUW1OWk56dkFyWlBLRkFSOERnZ1phbTdJVW5qRDRRd1R6dVprVDh1WWJZRnp6bDRQTGhmTTJBVHQxOFkxcXBrelFlcDI0a3VNRmZOcS1MNVZOQjA1MEx5aU16Q2owdGVCd1NGZVNnUnZCNnRhb1M0anQ5bjltMTdSWWVwYXhNUXYxdjJDdVJNdTA4QVp3SlU0NjBNaEw5Wm5BWVRyUTdydnNWdWNUOF9kdFQ4ZDU?oc=5"
       },
       {
-        "symbol": "SUNPHARMA",
-        "ltp": 2170.8,
-        "pct": 4.62,
+        "symbol": "BEL",
+        "ltp": 426.15,
+        "pct": 1.66,
         "catalyst": null,
-        "headline": "Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns",
+        "headline": "IRFC Corporate Actions: Latest Updates & Details",
         "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUk9DRmdWZENrTDdWSVpBM0JHOG5HVVgwaGdNVHdBWkFwc0Y0V2J3anVmbFJmcFk2NEgzZ0tjUEtkd3hrUm5aSExXdzU3QXN5dmhnVTFjbHE0VWt4eVBXZzBuX1lsdnVMTGl3QjJpbThNUkFzYnpaXzVISUJQQXdrUlVsS0tqTXFDS1F5MlE5X0dRQ1AxYU9IUXdIM1pEcTllTWJGMGpHSW5VdmVNMUJ1Y0Y0TnRtRlViYkpsSWJVT01BdG5MU1JyLVBuM2ZmRFNOOE5yNzVmcHk3YTV2VEE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOThNWXczc0c1VXFnNDdRdU52ZzNzaEZZRTBfeHIwSFE4b1Z5V09UYkxQcFhWSEF2cnRYS2s2d19XcmI3TkNoeHdWZ083ZkRpdExHbTN2NFhXMHRUUV9PZXpjWU9qR0FjcUF6RGVUdnVPQmFyaHZ2UGVTTFRkTzREMnhnOHYzSzlVVEp5eGZZd01sUWF1NXFDLVYyWmpiUQ?oc=5"
       },
       {
-        "symbol": "CIPLA",
-        "ltp": 1589.5,
-        "pct": 4.54,
+        "symbol": "INFY",
+        "ltp": 1115.0,
+        "pct": 1.47,
         "catalyst": null,
-        "headline": "Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns",
+        "headline": "Nifty IT Remains Nearly Flat on Monday Amid IT Spending Concerns; TCS Share Price Falls While Infosys and HCLTech Gain",
         "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUk9DRmdWZENrTDdWSVpBM0JHOG5HVVgwaGdNVHdBWkFwc0Y0V2J3anVmbFJmcFk2NEgzZ0tjUEtkd3hrUm5aSExXdzU3QXN5dmhnVTFjbHE0VWt4eVBXZzBuX1lsdnVMTGl3QjJpbThNUkFzYnpaXzVISUJQQXdrUlVsS0tqTXFDS1F5MlE5X0dRQ1AxYU9IUXdIM1pEcTllTWJGMGpHSW5VdmVNMUJ1Y0Y0TnRtRlViYkpsSWJVT01BdG5MU1JyLVBuM2ZmRFNOOE5yNzVmcHk3YTV2VEE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMUY4c2Q5M0lxS3ZpT2otV2xSVzVHSzBfTC1nVEh6eHJ2NUg3QmRXXzVPVW5oQXVadEltZF96aklhNVd4aTltdDVibFRyOFdjOUMwWGd0MUtYcnBSTEhnUTQwejZLX3lRVnRYVEgwdUNlSjItMXRTTzNjdlN6TW03Z3d6QUZKcERLU2JSUVpCNlpCTGQzUXVpNUR2UV9YNEM0YmZSTWpjdjVJeGFPdl9XN1c0ZjJQZDVjWHF4S0h3N2I0eDN1UjAtQmNyT0tQbTNfRWl0V05ReVl0Sl9YMEwxVmVlQ2g4VWtXOThfUQ?oc=5"
       },
       {
-        "symbol": "TECHM",
-        "ltp": 960.8,
-        "pct": 3.15
+        "symbol": "TRENT",
+        "ltp": 3235.0,
+        "pct": 1.22
       },
       {
-        "symbol": "SBIN",
-        "ltp": 1112.0,
-        "pct": 2.7
+        "symbol": "BHARTIARTL",
+        "ltp": 2016.9,
+        "pct": 0.72
       }
     ],
     "losers": [
       {
-        "symbol": "INDIGO",
-        "ltp": 5582.0,
-        "pct": -2.24,
+        "symbol": "ADANIENT",
+        "ltp": 2265.8,
+        "pct": -5.03,
         "catalyst": null,
-        "headline": "IndiGo shares fall 5% on Rakesh Gangwal-Adani talk report; NSE, BSE seek clarification",
-        "source": "Business Today",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNemhldVNONjY4Z0dvbjdBRkI0bnZnM2dQcERBOHhrVGNkOUhDSXdHZG1iWWpzUWNrekRNMGdFRFV6ci04cVV2cExwWHVacmQweHpzeFo2MmdxVk5KS3dKVGRzNGFaUTZVNXpfMldFTFNIc01MUmFLYTJrR2FGU1YzQlRvdVpHWlh0Qjh0RWt4NGVsYXVrSVR5aTBtbnJRT3lfaDFjcjg3Q2t4Z1ZTa0d1bmppcF9NeUhLZ2VtYi1va1hRWllhbTZwbzNKaVRnOERWTTJxb2FrcFlucmNxdzBKQlE5blluQdIB6wFBVV95cUxQNkFZMXdmaVZ6TGJFRnhBb2tRaXdzcWxsRlJMY1AzSDlzVm43aXBCS1Qtbnp3ZXpuWjZVcE8tMTZ1SEUzRmE5VjhHb2ZuSC1CVkxGWUJ3akpVSHFPUk1rRnBBcnpxSy1IdXZRSWNXOXE1SUdQN1dfc0dmOTBQQnRqdkFTcUdoOEVZclJtZ1F4ZGFxU2JFUFpFMVByazlMZ2hHVUhwS3A4dlJYczY5Z1JaVGhOOVVfM0syVjFZRlRsZ3NpSzlwb3ZKRnRDcnAwNVJ5MERvbV9iOFpRZld0NHF5dnpHQ3pETS0zRDFV?oc=5"
+        "headline": "Adani Enterprises shares plunge 9%: Is a large block deal the trigger?",
+        "source": "Upstox",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTBFOWlqSEdrTXVmWkVQYUdRektDaE5ocW02YUlZSWhBSUo0Ynlvekl0RUNjZzd1QkpBT0NOVzhfc1Z0VnFwNkNEN2RkVVZ4djhMb2otZVh3c0IyTmZqem94TVBvWjhwM0EzWWFUTDJqQmdPVE9leVlGTWg3YTgwYkFVZk5rZGZ1cEhDQzZPZVlHNjNQWDBCN1U3dU9lSWxHbTMyaVpUbVZ1ZmViMzdOUURvWFlmc3diU0kzc1pPbVl6N2M2?oc=5"
       },
       {
-        "symbol": "BHARTIARTL",
-        "ltp": 2002.4,
-        "pct": -1.75,
+        "symbol": "DRREDDY",
+        "ltp": 1327.0,
+        "pct": -4.24,
         "catalyst": null,
-        "headline": "Bharti Airtel DoT Karnataka Penalty: Subscriber Verification Fine",
-        "source": "Kalkine India",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRFFKZlRuYlhsaDFveE5pZ2pGVExvOXZUXzI0R1VDaXZuNXhMYkNxdlFNWDUwbkNoM3BPRll4QWhBb05McG1GUTdXRi1hMlVTZ2tzWjB6Y1VUOGxPZ21iZHFMaWttUVpBcmhlMWNrV1N6RVJZOGNXRW9aaDI0OTV5a29OMUlEdjlobnlfaGtSX2dOOEZTUHNmeF93SlBBU1pCcGlERWM5VTBQZEZQeEd4QXhaQm9yTlktZ0dKeFg2U3lJa21fNVRvZWp6Yw?oc=5"
+        "headline": "Titan Company, Trent, Adani Enterprises, Dr Reddy's Labs top gainers and losers on Nifty and Sensex on Mon",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxORzV2Rkp3RnlfSnF1UldyWnZ1SWo4Vk95U2xlX0IzVFRoX2hsV2tQR3FiQzBYNURrVFhTdUJMQ18xNkpkVXJaYjNVU25tVE5NVkNfU2xRZUptdUpTSUdfdUtIZl9qazUtT1NfQWpwQlEySHZWaGRuVzdrX0lQY1hOQVNCbF96dmtISjBfNmZhWVlKNV9nLTVuelVSYm1pS1E2RV9ESmFtell5TmdjRm9qTy1NU1FfVDdPTVdVUkJBeUVuclNnUWN0eTFsQVZhUVhDY3pxN1FOQ1ZubTdNMUJZcnhCX1ctSGVKaHJ0bUVjeFpyS1BYbHJheDBibXozZVQyMDJ3a05CUlhDZFnSAZACQVVfeXFMTkt3eGNqeU1RZ2ZLUE41UXhaT1ExZW92SEVtemY1azhPTWFoX2pzYlVveUV2RnNNTlRrZGQxS1A0ekV3aEwxWmtRSnlCai1QX1JkUW1pQjJGdVp5UGZHd2FUTFJRUW1OWk56dkFyWlBLRkFSOERnZ1phbTdJVW5qRDRRd1R6dVprVDh1WWJZRnp6bDRQTGhmTTJBVHQxOFkxcXBrelFlcDI0a3VNRmZOcS1MNVZOQjA1MEx5aU16Q2owdGVCd1NGZVNnUnZCNnRhb1M0anQ5bjltMTdSWWVwYXhNUXYxdjJDdVJNdTA4QVp3SlU0NjBNaEw5Wm5BWVRyUTdydnNWdWNUOF9kdFQ4ZDU?oc=5"
       },
       {
-        "symbol": "AXISBANK",
-        "ltp": 1405.4,
-        "pct": -1.7,
+        "symbol": "CIPLA",
+        "ltp": 1525.6,
+        "pct": -4.02,
         "catalyst": null,
-        "headline": "NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxONUFuODlTd0N2a1JFS3VQdWVLOXhNUUFxRVZmTVR5N2lhRlctYzFaYWx2T01RWnBmSEhKV3h4Tl8tSWZqWjYtTUFUdmpuanBtLXN0emZGNVdxSkxONmV5eHRLdzBSNU9BcjJhX0RWWVAxU2MxYlVBVEFkUkRwYThFYjdqSmdUd2RlaFpFLWFRdEo4REtEZl9oZmhHMHpPZ2ZTTUVjckRmNGVvMEdTMDVMYVZpR251UERDRlV1aDZKQndqb0FraU9hNVRpdXNxeGppdlNyM09tQmhZeUVMOXBvMGFpeC1ieDl2bUJ3QWhGVHMwa0hacnNwOHFIMC1jcU9wZEV5M2ZXU2VCeTc3TW1rRdIBlgJBVV95cUxQX05MOHp0cVJMQnE3QkIxMmJHYll2cHBTcWM1cl9OdVdLYWtvNzdmZkRZU0FUZ2V4eFBBODdXUjJNLVJPUDY1VldiVy1LandKN2l3SlNZcGRud2Y1MGVJVmhaS1REUU5DNF9SMDhoelg4NVB1RHc4Y09kN2otVElLRENGeUJkd3lQZ1hmdmRJQ3FUSmg1WnU0S1A5czZYVEotenZGd0NFVXJpNHh5Zk5KUTFYS3FGSEtuaEZCY0hQZ3FWa0wxY2ZoenllMkpuM2FQUzl2TFZEWmJQS295bEZEOEhwWXE2TzZsUkJ1bzRxc3dzZmFjeWlqQnBpMF9zZDY4MDRxUWJ6OFh1V1NTRWFxSDRZWmt4QQ?oc=5"
+        "headline": "Top gainers and losers, Dec 21: AEL shares tumble 5%, Dr Reddy\u2019s, Cipla fall 4%, Titan rises 2%",
+        "source": "Upstox",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcnlKQ1poTDZ0ZThBNXhUcWN6NE9kM2FSV29ORDRhcVc2aGJfTW9YdlZPYlBPRkZJVjk2cndfQjU3Y1hVUTNJUWtBUjBVcW5BbTRjU0d1Rzhibi0wVDFyN0wtUVVxc3BSRHNNT2RRak11V2RtVFptbGVUUnJ2QkpqSkxyTVJQTnQzQ2Y4VkJqSlRFOU1vWlprWXlHMnNydnhXcEVDY1RMTGt1V3RWWHZ0b3Q5dWt6TmI3N19OeDVjajVlSTNiUEdQQkVVRTlsYVBla3ZVQWprZ2pjSVlIazNr?oc=5"
       },
       {
-        "symbol": "ICICIBANK",
-        "ltp": 1636.3,
-        "pct": -1.4
+        "symbol": "ULTRACEMCO",
+        "ltp": 11790.0,
+        "pct": -2.71
       },
       {
-        "symbol": "HDFCLIFE",
-        "ltp": 596.7,
-        "pct": -1.21
+        "symbol": "JIOFIN",
+        "ltp": 204.5,
+        "pct": -2.67
       }
     ]
   },
   "catalyst_sectors": {
     "top": [
       {
-        "name": "NIFTY PSU BANK",
-        "pct": 3.13,
+        "name": "NIFTY IT",
+        "pct": 0.15,
         "catalyst": null,
-        "headline": "PSU banks may see foreign investment cap rise to 49% under Banking Reforms Bill, 2026: Report",
-        "source": "Telegraph India",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU3pwZko3aEduUm1WM0xNV1dORlRyN1Etdm9ncEw1ejVsUl9vc0ZNOU1MbDdmSkVVN0FBdElZTFVLVkxpUkRaTGVQNGVjaUYtbVN0TUNYNC1zNU1vSDZjR3ZLVm9kM2NncVQwNzNIRkVuSVJxWFdKNTVUZkx4dW9kdzlKM2VmUU5PSHlrYU9MQ3o3dm9zT18tTkV0Zk8xaWYyLXk2TGI5LXFUNW0zbld6S3NzS1pyVnNWdG5WeEl1TWxYX0NIbWhNaFBPNXdIUWVRWU9wUEp3NDBLSXpzZ0NabG4zTG96QdIB6wFBVV95cUxONTNIRGpra1F2QzFKWTRMNzVaV1dkOHlqdFB6SGdsTXZ2UXRSS1l6ZmtSOWx4bXVnS3c3aUVjVWt6THNBZlYxWGJDRjdCVVZpODlZYWViNE9XQ0VoOUZBdWQ2c19ib0VMMmJseXhPRDlQanBTVjQ4MnY0S3NrOFJOZldVb3JQenNjLVJuSG9FR2xWdTRLb1R6LUZUa0hESzhIZFJxbGMwbDlPcDNmM1F1VnlVb19XTFJfTktZRTViYU14eGctRHY2UTl2dTlXMXo2Q1EyWXRlMVlzbmpvNU45SFJJMF9wc0NBa3JJ?oc=5"
+        "headline": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5"
       },
       {
-        "name": "NIFTY PHARMA",
-        "pct": 1.48,
+        "name": "NIFTY REALTY",
+        "pct": -0.07,
         "catalyst": null,
-        "headline": "Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns",
-        "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUk9DRmdWZENrTDdWSVpBM0JHOG5HVVgwaGdNVHdBWkFwc0Y0V2J3anVmbFJmcFk2NEgzZ0tjUEtkd3hrUm5aSExXdzU3QXN5dmhnVTFjbHE0VWt4eVBXZzBuX1lsdnVMTGl3QjJpbThNUkFzYnpaXzVISUJQQXdrUlVsS0tqTXFDS1F5MlE5X0dRQ1AxYU9IUXdIM1pEcTllTWJGMGpHSW5VdmVNMUJ1Y0Y0TnRtRlViYkpsSWJVT01BdG5MU1JyLVBuM2ZmRFNOOE5yNzVmcHk3YTV2VEE?oc=5"
+        "headline": "Oberoi Realty to acquire remaining stakes in Homexchange, Moveup Real Estate",
+        "source": "ET Realty",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaGFhcEJHa095Z05aaFh0dHEydkZDTkhlazdIcXBHZlpYTmJBTkZpOHFqSGRaaXpBbGdVMW5rMzUtZV8xTFBWcEN1M1JKNFRZQkFMNkxNQ0ZPR0lLZEtoMEk0MFN5bFp5ZDA4cTFBWW9SQWVQVmVzR1NfdVBhVW03bVM0cjJRUU9IQXZpSGFhSFg0U1pDZXIzaG1SVmNsVC1xRW8xcFFwRWlrRmZ1Z081VDBENTdoa21ZdTh4SlZtQ3ZRN0RzMGdKVVVRQXE3Wnp5X21NaU9IN2xNbEHSAeABQVVfeXFMT2RaV3o4eEZOeDdqdXJpNndpU1VIcS04M2tnTi1HM3AxcmlvS3c3blJxbldFYTBSX2x0NE1EUWxlX1VaNXhtVXo4UjdKNVR3NnhFbm5zVTZjZlphd2dkRDZVSExoR1c3NTRLR0hJSnlyWlhLVkE0eDlDV0R1OHc2aElDZXlUbzdOTGF3TDQ2Q2dWUUNSLUlQRUxxYzU0ME1zbFBMbi1yTlpRZ2lUTlNiRC1NNzhGS01FMVJzbWtWcU1FalJLXzVKZjgzWTUwSkI2Nk43X2JHcWp0eURQT1MtY3o?oc=5"
       }
     ],
     "bottom": [
       {
-        "name": "NIFTY REALTY",
-        "pct": -1.83,
+        "name": "NIFTY PSU BANK",
+        "pct": -4.3,
         "catalyst": null,
-        "headline": "Sensex, Nifty fall for second straight session as banking, realty stocks weigh; India-US trade deal in focus",
-        "source": "DD India",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNWRPVDR1VTV4dlhZTGI3bWtHZ1U4ODJwdUZZT25OX3poX05FaGR0N0hUT3lCWG1IRDFraTRYV0VYeXNVLXBRVk5YUzlFX3I5MnpvdlhFYVFuY3ZuQ1FDSHBtNHBzTmdwT0NKd2xvX29xd2lVbl9aMGpHcXNLMmlvQnktaWdFUi05UEpmSnREd1lNbFRCTWYtZ1ZWMUhmRkk5cHd0eUJxMHdxMVpPWERldlBVMENqUWlFa1hBeDJXdVBXWUUzMDMwTnBfdzhDbEZXYWc?oc=5"
+        "headline": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5"
       },
       {
-        "name": "NIFTY AUTO",
-        "pct": -0.14,
+        "name": "NIFTY METAL",
+        "pct": -1.61,
         "catalyst": null,
-        "headline": "Nifty Edges Higher to 25,728 as Auto Gains Offset Construction Slide",
-        "source": "scanx.trade",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWGhFcW9tZXR1N3Z4MnNUOUhaRk5WWHNKdFl5X0NiUk9TSUdxQUZPR0xTUnYxNDRndlN3eHBCNHRMWTFsT3htdnVwaW9DLUQ1UUdJYTU3cXB2REJTdE5ZLXMwWDlZNkpkVXR4QnQtdlNSd0ZqM0ZCOXFJYWozR2d4S3VHYlNwTUYyeTVWU3R3Y2xPdGVERS1XSWRFWjE3U3J3YWo1R0dNZWpqb21iQ2Jtdk8yYTRkN2RWeUVpYThJV1Zqdm9PTFE5V1lPMkhZLUVoUnFqcHdSRzJNaE1oVFNnclZyTDlUcGhoM29NOVZ3aHp5Vl9YMTFWcVEwTTdRXzVL?oc=5"
+        "headline": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5"
       }
     ]
   }
