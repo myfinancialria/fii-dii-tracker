@@ -1,55 +1,51 @@
 {
-  "date": "2026-12-29",
-  "date_pretty": "Tuesday, 29 December 2026",
-  "mood": "Mixed",
+  "date": "2026-12-30",
+  "date_pretty": "Wednesday, 30 December 2026",
+  "mood": "Risk-Off",
   "nifty": {
-    "last": 25274.85,
-    "change": -115.8,
-    "pct": -0.46,
+    "last": 25078.65,
+    "change": -196.2,
+    "pct": -0.78,
     "year_high": 26373.2,
     "year_low": 22179.9,
-    "advances": 14,
-    "declines": 36,
+    "advances": 23,
+    "declines": 27,
     "unchanged": 0
   },
   "banknifty": {
-    "last": 62849.75,
-    "change": -542.0,
-    "pct": -0.86,
+    "last": 62653.45,
+    "change": -196.3,
+    "pct": -0.31,
     "year_high": 65193.4,
     "year_low": 49954.85,
-    "advances": 2,
-    "declines": 12,
-    "unchanged": 0,
-    "catalyst": null,
-    "headline": "Sensex falls 337 points, Nifty settles below 25,300 as PSU bank, realty stocks drag",
-    "source": "bfsi.economictimes.indiatimes.com",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVWZvZmJNN0pJcTZUQU4zTFBqYXotYmN3SXM4NzdodHJuLVhXeXdZc1U0ODdMTzBPcXNaNVVyZVBHRjhQMjQ4OVRDRTByYWhmLVJJclZrbmhyRlpYUlQyUkt5WXV0bHU4ZVpEZXdoVlo3RUlTRl9IOG90bUtZYzA3U0JhRlVaQ0g1U1c0MHp3blNLc3I0eWRzbUM0Uk1hcFRFVDVaUjlqTExrQ0lKdFZqak5CYnVWaEx5TEFqQm5acjNWVkpmNW4xZW13WVpCbFUzMHVIMnN6VXPSAd4BQVVfeXFMUHpOTms4MjgwaGdDWk9iU0Y4S3NtZnVjcjFKVnpndFZ1QTd0OFozd2IwNlYzakQxU1lmQzYyQ0JVT1FaXzYzWDRDM2tLWEpCY1YtY1VoNjR4R2NDOThCZFJHbmJvd0RCb2hXQlNrS0lXWHpLYjl6TlExT0xORFV3WUlaRDFQaEg5bTc2aVR3bFhNY25uTkgyRHY3MUFsUHlKMlAzQ1EtSWgwWC1NME4zd1RFNUJ3U2lwd0lqT0lza2FFdmIwSEdaaS01V1BpSTF4ZlF6M3d5QjJqNXhraXJn?oc=5"
+    "advances": 10,
+    "declines": 4,
+    "unchanged": 0
   },
   "sensex_proxy": {
-    "last": 25274.85,
-    "change": -115.8,
-    "pct": -0.46,
+    "last": 25078.65,
+    "change": -196.2,
+    "pct": -0.78,
     "year_high": 26373.2,
     "year_low": 22179.9,
-    "advances": 14,
-    "declines": 36,
+    "advances": 23,
+    "declines": 27,
     "unchanged": 0
   },
   "midcap": {
-    "last": 60947.5,
-    "change": -133.85,
-    "pct": -0.22,
+    "last": 60416.95,
+    "change": -530.55,
+    "pct": -0.87,
     "year_high": 64450.9,
     "year_low": 52032.85,
     "advances": 36,
-    "declines": 62,
-    "unchanged": 2
+    "declines": 63,
+    "unchanged": 1
   },
   "vix": {
-    "last": 13.1,
-    "change": 0.15,
-    "pct": 1.17,
+    "last": 13.39,
+    "change": 0.29,
+    "pct": 2.21,
     "year_high": 28.91,
     "year_low": 8.72,
     "advances": null,
@@ -57,189 +53,179 @@
     "unchanged": null
   },
   "fii": {
-    "buy": 13090.16,
-    "sell": 8359.14,
-    "net": 4731.02
+    "buy": 13379.39,
+    "sell": 13748.47,
+    "net": -369.08
   },
   "dii": {
-    "buy": 14085.27,
-    "sell": 16179.36,
-    "net": -2094.09
+    "buy": 43576.54,
+    "sell": 41097.16,
+    "net": 2479.38
   },
   "global": {
     "Dow Jones": {
-      "last": 50455.94140625,
-      "change": -25.98046875,
-      "pct": -0.05146489631343893
+      "last": 49962.51171875,
+      "change": -493.4296875,
+      "pct": -0.977941692787202
     },
     "Nasdaq": {
-      "last": 24936.33203125,
-      "change": -154.298828125,
-      "pct": -0.6149659169185335
+      "last": 24729.818359375,
+      "change": -206.51171875,
+      "pct": -0.8281560201641666
     },
     "S&P 500": {
-      "last": 7393.39990234375,
-      "change": -25.5703125,
-      "pct": -0.344661209837982
+      "last": 7331.43994140625,
+      "change": -61.9599609375,
+      "pct": -0.8380442253347928
     },
     "FTSE 100": {
-      "last": 10945.4697265625,
-      "change": 7.4697265625,
-      "pct": 0.06829152095904187
+      "last": 10948.6298828125,
+      "change": 3.1298828125,
+      "pct": 0.028595156114384904
     },
     "Nikkei 225": {
-      "last": 59947.26953125,
-      "change": -297.76953125,
-      "pct": -0.4942639856886556
+      "last": 60755.80859375,
+      "change": 808.5390625,
+      "pct": 1.3487504415501619
     },
     "Hang Seng": {
-      "last": 22383.55078125,
-      "change": -313.859375,
-      "pct": -1.3827981819924733
+      "last": 22496.08984375,
+      "change": 112.5390625,
+      "pct": 0.5027757374145948
     }
   },
   "fx_commodities": {
     "USD/INR": {
-      "last": 93.56700134277344,
-      "change": 0.7278976440429688,
-      "pct": 0.7840420846856176
+      "last": 93.67500305175781,
+      "change": 0.17510223388671875,
+      "pct": 0.1872753151126879
     },
     "Dollar Index": {
-      "last": 106.79499816894531,
-      "change": 0.39499664306640625,
-      "pct": 0.37123744116707935
-    },
-    "Brent Crude": {
-      "last": 86.88999938964844,
-      "change": -3.2600021362304688,
-      "pct": -3.616197538604186
-    },
-    "Gold": {
-      "last": 3556.300048828125,
-      "change": -46.800048828125,
-      "pct": -1.2988828386579536
+      "last": 106.98300170898438,
+      "change": 0.173004150390625,
+      "pct": 0.16197374248203547
     },
     "US 10Y Yield": {
-      "last": 5.064000129699707,
-      "change": 0.028000354766845703,
-      "pct": 0.5560038923397093
+      "last": 5.056000232696533,
+      "change": -0.007999897003173828,
+      "pct": -0.15797584514770183
     }
   },
   "movers": {
     "gainers": [
       {
-        "symbol": "TRENT",
-        "ltp": 3264.0,
-        "pct": 1.65,
+        "symbol": "POWERGRID",
+        "ltp": 273.7,
+        "pct": 2.62,
         "catalyst": null,
-        "headline": "Trent, Bajaj Auto, BEL, Tata Consumer top gainers and losers on Nifty and Sensex on Tuesday",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcV9ZQmlKdmRybEYyekNjdUhxSEhsLXl4TW1zdFY4ZkhNVTRaV3dEaUxsNGdKUldDMmQ3VWZQd012WnljcmRQZkRjcVNwZEh0dU1oM2dXYTFaQjdhRVA3YldwaUw3TjF5OHFZWXgwMmtzd0RzYzVieTVjTzlLWU1aVm96U2RwYWJRQmNWYWF3eDVnUjNUdkpscmdXUWl0YU1BdkVTMEdhM3MyUk1OYV9obkg2QnY5dzNCRXFZcWxiazlTck14S0tsMlZJdEZQc243eHA0eWM2YUVMWUh5UGMybzNOTzZudW5GUHR3SmhFMi1ZQ2ox0gH6AUFVX3lxTE9EMUk2aThXdk5mOUx2WmZKT051Z29CNkhjcDVrUzlZMFRTazFJYmhxX3kyRjhpQ2NNY2RGaGpvNGJ4QW1ZX2dFalBTUTYtUmVhN3JLN2wxVDc1M3dFQzhDdlNwQ3pWXzlQbVE4dmlIZ3ZxeC1kWjhFeFRIaUd2VUFCMk84NFVyOHI3cXhjQU9XV3RPeGxLMDdvbWVLRHJSd08zRFkwTmhsZ1pVcmQ4U0s3dFlpRG9QOFdFejNOSlpnZExaUjVtMmt3MmNTdEV5a0QwVGlBVTZUTkxPbzU1UU51cDlaRnYxMUQtUnlxdjl6WVB0YndsSkRrWHc?oc=5"
+        "headline": null,
+        "source": null,
+        "link": null
       },
       {
-        "symbol": "BAJAJ-AUTO",
-        "ltp": 10437.0,
-        "pct": 0.94,
+        "symbol": "ULTRACEMCO",
+        "ltp": 11995.0,
+        "pct": 2.39,
         "catalyst": null,
-        "headline": "Trent, Bajaj Auto, BEL, Tata Consumer top gainers and losers on Nifty and Sensex on Tuesday",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcV9ZQmlKdmRybEYyekNjdUhxSEhsLXl4TW1zdFY4ZkhNVTRaV3dEaUxsNGdKUldDMmQ3VWZQd012WnljcmRQZkRjcVNwZEh0dU1oM2dXYTFaQjdhRVA3YldwaUw3TjF5OHFZWXgwMmtzd0RzYzVieTVjTzlLWU1aVm96U2RwYWJRQmNWYWF3eDVnUjNUdkpscmdXUWl0YU1BdkVTMEdhM3MyUk1OYV9obkg2QnY5dzNCRXFZcWxiazlTck14S0tsMlZJdEZQc243eHA0eWM2YUVMWUh5UGMybzNOTzZudW5GUHR3SmhFMi1ZQ2ox0gH6AUFVX3lxTE9EMUk2aThXdk5mOUx2WmZKT051Z29CNkhjcDVrUzlZMFRTazFJYmhxX3kyRjhpQ2NNY2RGaGpvNGJ4QW1ZX2dFalBTUTYtUmVhN3JLN2wxVDc1M3dFQzhDdlNwQ3pWXzlQbVE4dmlIZ3ZxeC1kWjhFeFRIaUd2VUFCMk84NFVyOHI3cXhjQU9XV3RPeGxLMDdvbWVLRHJSd08zRFkwTmhsZ1pVcmQ4U0s3dFlpRG9QOFdFejNOSlpnZExaUjVtMmt3MmNTdEV5a0QwVGlBVTZUTkxPbzU1UU51cDlaRnYxMUQtUnlxdjl6WVB0YndsSkRrWHc?oc=5"
+        "headline": null,
+        "source": null,
+        "link": null
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "ltp": 1115.4,
+        "pct": 2.3,
+        "catalyst": null,
+        "headline": "Nifty 50 Heatmap, Dynamic Heatmap of Nifty 50 Stocks",
+        "source": "Trade Brains Portal",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9STFBjTkk4a3pucXBKSkxhNGpsVndfQTcwUHE4aG5oRmtPUms3Y3VHWDlIYnZsRVRtWTZPUm5MYXAzSlFnNkxCbHpnbF9BUzBkNEY0ckxwQXJldzNRWkE?oc=5"
+      },
+      {
+        "symbol": "GRASIM",
+        "ltp": 3176.0,
+        "pct": 2.14
       },
       {
         "symbol": "SUNPHARMA",
-        "ltp": 2167.5,
-        "pct": 0.86,
-        "catalyst": null,
-        "headline": "Sensex rises 200 points, Nifty above 25,400 even as headwinds get stronger for market. What lies ahead?",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQzJNRnZYUjNFc2hXdV9vVm5KRk1KWkZPNGh1MTBnZDNxRWl0OU9xV0VXdHdoTVkxR1dkcUZFTmFHYWZPb1dHbTh6b05zOGtnMlpERXNDVVM1TnR6ZVhWbWk1WlF1bXJWRWpoYWRhV1Y0eG9LNlhJOEpaZlVVeWZxNTRDSTdfb3FXNm5JempVeHdyVEE0YldUeF9Uc1JIdjh2aUtXTmZ2Xy1YVU5yQmx4X1U2WUhzVEFoZ2RJb3hlSGsxN3ZGU3Vib3BqZFNCSGpMWnpLVTdVSm1sMXhRbHU0amZka3p3S3VTRTJxMkhkUjJPXy10OFdIY2x6ZTHSAYICQVVfeXFMT1ZTTjFQRnZZSGIwbExmMFMzZEFJRm1id3NFcE5taC1oRGFCcTBPOHp5UUxaR01DS0NfbzFtU0ptOFRtc0tZM2NmVkdiZEptdVQzYlB0YUtaeU9sZUhqa3lZLThZcW5lMTltc0NWZmlNWHFGeTJCZFRLdkdzbnlEQzNrRXhNdW9neElXNERjZXBQMElmZlZQcHFUZHM4Vmx2WUgtcFA2QjBQMTlhVFh2ajVObm5McE1OcDlkSVpPNW11bEx1Ym5hQXNxd3pvdnJDbmVpSnZJanhlRk42V3lZMjk0U09PdlRyb2xKdkswYkZkMWJlZDVtajNhUnpKVTNwUFRR?oc=5"
-      },
-      {
-        "symbol": "JSWSTEEL",
-        "ltp": 1318.9,
-        "pct": 0.69
-      },
-      {
-        "symbol": "BHARTIARTL",
-        "ltp": 1954.0,
-        "pct": 0.39
+        "ltp": 2206.2,
+        "pct": 1.79
       }
     ],
     "losers": [
       {
-        "symbol": "BEL",
-        "ltp": 400.0,
-        "pct": -3.33,
+        "symbol": "BSE",
+        "ltp": 3966.0,
+        "pct": -6.3,
         "catalyst": null,
-        "headline": "BEL Shares Slip 3% as Defence Stocks Face Selling",
-        "source": "Equitypandit",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZjYwa0YwT1lCNTNYRVN5UVdhR3ZuNERVN0oxUjZIdkFVNEw0bm1jNENxcUU4ZW5haDhKaVR5ZHNqbGNBNzFoeFVxbkQxTXFRRFl0b2tuU3NLamJ1WmVZOG10MGRKQjRIa1lLMUgtbWozMTNCVm01Uy1HTmQwNXBDY0V4Zl8?oc=5"
+        "headline": "BSE Limited shares fall 6.30% as year-end selling deepens",
+        "source": "Multibagg AI",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd3hIUkM3dExKb2hZWmpsbXVpVWZYRmxJN3pXTjdQa0pEd20yYkphRkJ4Q0d6Y3dLQzFmTzlDSFEtOHZrMjVwTGJDRTl4MjltSnF6ZmQ0YUw5TllkNDJnV090OVJwb3k1RC0xYTh4blZBQkhnNHpuZVFzUTNuNms?oc=5"
+      },
+      {
+        "symbol": "SHRIRAMFIN",
+        "ltp": 818.0,
+        "pct": -4.06,
+        "catalyst": null,
+        "headline": "SHRIRAMFIN FUTURES Chart & Price \u2014 NSE:SHRIRAMFINH2027",
+        "source": "TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4ZFlUZGFTdDEwQnlmTFMwTmR1S2NpV2o2YjkwMjhqck1hcTVRTm04cjhEdkJUQ3MxQTkxSk90cFU3RHlWdzV0NFpvN1ZsUF8xQ0ZKMlBhRm1scTR0eXRLbEJZTUdsOG8?oc=5"
       },
       {
         "symbol": "TATACONSUM",
-        "ltp": 1095.8,
-        "pct": -2.58,
+        "ltp": 1057.2,
+        "pct": -3.52,
         "catalyst": null,
-        "headline": "Tata Consumer Shares Fall 5%: Why Is TATACONSUM Down?",
-        "source": "Univest",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWU43UGg4LWtZdGFoeG5OY0RIeVpEay15QTdUT0JRYTlWTXM3R0x6TjNFcXRZNGxBcmN2MVVSdkZsQTZ1VzEyWmh5aW9rbVcxanotY1hxOXRLX2NyOWVjNUVDdFdpUkV5a2hUZGptSmVOR3dOYVd6Y2pmZkRZOEFjeWxyM2ZPdFFMR0pRUXZaMmFTQ0N3RmUzOGJ0OVRNMmVLX3pZRDFORm41WF9odjNqT2RtZndrN0kxMkYzU013dTh6RXBPc1ZqYTVQRnI?oc=5"
+        "headline": null,
+        "source": null,
+        "link": null
       },
       {
         "symbol": "HINDALCO",
-        "ltp": 901.7,
-        "pct": -1.78,
-        "catalyst": null,
-        "headline": "Top gainers & losers on Dec 29: BEL drops 3.3%, Tata Consumer lost 2.5%, Hindalco down 1.7%; Trent gains 1.3% \u2013 check list",
-        "source": "Upstox",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZkxXTGtkdHBMcFhRc2hUNk54S25tbXUtcHRCNFh1cGF4OEI3U2tCYTRkellzWG4xdzFLSGZaV05hWXc2QWlzbjNTLUNSSTl3Y0xPY2U5el9QeGdzdHNzRmk1Y09iaFpZdU81ZUtvYVVYQlUzTlVzMVNDMzhORGItX05GcEQ2eVE4RUZNekMwSTRtNHJEc3c0NHVhektPUDZnb1Y4aGtMX29JcXYyTGRvU2xqQ24xUVp6bWJOY0tHLThCaVhPNGllTFBlR3lFYmJiUHlqeXBDX3Npci1KLTZPZXdkMjktYU9iMk85VUFwVVh0dDVfSlBoTHlSam9zX3IyQzBj?oc=5"
+        "ltp": 875.05,
+        "pct": -2.96
       },
       {
-        "symbol": "CIPLA",
-        "ltp": 1513.0,
-        "pct": -1.68
-      },
-      {
-        "symbol": "SBIN",
-        "ltp": 1085.1,
-        "pct": -1.52
+        "symbol": "DRREDDY",
+        "ltp": 1324.9,
+        "pct": -2.44
       }
     ]
   },
   "catalyst_sectors": {
     "top": [
       {
-        "name": "NIFTY PHARMA",
-        "pct": 0.54,
+        "name": "NIFTY REALTY",
+        "pct": 0.04,
         "catalyst": null,
-        "headline": "Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains",
-        "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMkNtdjE5LUduUGN1Q21PVzNPY0RoZFlmUTdRZTRzVFJxNUptQm1VOE5OQ3VITkNYUURxV0ZGdERBbWNHU0hKWFVZOFpXMlVOZkIzT2ZoS2tRZHAwRG14Z1BJZzRxSmVVVEp2cXBTbXZXWnZSTk8zcmtsbDZkN0FfQ1YzWXk3Q0FqNVRMemd4UkRwX2tLbW9WUVJlN0l5TUprSFlYZHR6MFBFYWRHUWxLX1BWYjRjT1dBUnprelBtM3hrM2hOMnBONTBodWV2LUxNSUJlYVEtSHZUNXU5aTFhTXBxWEp0Ylhv?oc=5"
+        "headline": "Sensex jumps 340 points, Nifty closes above 25,390 as banking, realty stocks rally",
+        "source": "DD India",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTR0a2UyVGRyTFZONFBOYzVZVzA3YjVZQTBlNG02bUN2bkpudjNFakZIb3Q2WnlDR25aWWE3Ul9GdV8tSnhPYTlCdU1SWm4xbGpHOUk2Mi1PT21QUmM0ZlB4R25vTHF4c1JZYkhqSGIzNDFsUlJoS0dKQ1NkZHV3RzhpY2RxcXRhZGFDTm9DcHlQNEFibnVkMEdkRzBHMlVMZXlESnhsaXVYd0ZtU3JF?oc=5"
       },
       {
-        "name": "NIFTY AUTO",
-        "pct": -0.1,
+        "name": "NIFTY IT",
+        "pct": -0.01,
         "catalyst": null,
-        "headline": "M&M, Samvardhana Motherson, Tata Motors CV: BofA Picks Four Auto Stocks As Growth Moderates In 2027",
-        "source": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNWVBGOEk2bjdLRG1wN2dlMFJsc2ROeWp1U2pMRS14ei12LUpQZE5jVkxsOGJyZ1F4VnMwY1MwRl9aUjZEaGJhYmpSNzlYN1M4UmxnanJEN01hQ25HVXBQc2lmZUR6MTQzMURFYTFpamlXaDZ1ZEZPUDJpVXp4aGtYekMwbFpzZUJSNFVjVXlrQV9KUjViNHU1ZlFKcWxXMTdyQ2ZoYjVzWkdNeHN4enNQVnhkclNkRU13MlRlTTN2SnFOcklFeHZ5R2VJZ3JDX3UzQ243QmlyVTJ4Nm9SS1A4dnZPaGZBVFkyb3ROWm96SG9OSm9MRy0wRTZvOTViOTdBRUEwTm9JQkVlVUNQZkRRaXJQdTFFTUFZZV9rbHBjY9IBpwJBVV95cUxQM2ctUVIxU2NDY1kyOTdDUlA0V3FXdnc4VHQ0N194VGo2ZGttOE9QQjIzVUxKU0Q4NUJCUmNodkE1b1JzVHVGRVdsMXF4OXZ2Y0QzR0xDS1I2VHMwMXhZMlQ4NGVfX2wwOUxLVWlrRi16WlpHc1BGQmZ0dUpaaGd2d2dDN29YaHh3Mk1HWkNpQXVTQUFrcmVrOW1JRnU5ZmZOQTFTOGRwbXVrMVNiclhkNjFUOU1CWjk2VkJaVzJmcXBqU3dyQUFTdEwtM203UTlzVmphdm5DNDRfWk92NHFWU1hJRTVtSkxGMnltNnlPcDNrZG53My1vMm1laFEtZk1SYVEwcDNzN3lSb3UxVTUtR1E2bF9CajFiV2VTdllRUTFsOUpLLTRv?oc=5"
+        "headline": "Indian stocks set for muted start to New Year as earnings take focus",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWlN5dXdEaVNEcUEweUhGaUhGNUlpSjJZWld6a1ZaZm5WRkFNLVFSREdNQXA4UTNOZlB0QWtGYVVUSklKLVZWNXNfUGZDVVhWeEhiUWRHclVkdDgzeTBrOWlfOXhLM09mZDZkX3ZPbU5LMlBBV0dJS1Z2SEVvSndDRHFjOEpUVFA2VUVmSUhYWGEzU3FER2VzSDFrVVBPSm5VbVB4bzBjWW5pZw?oc=5"
       }
     ],
     "bottom": [
       {
-        "name": "NIFTY PSU BANK",
-        "pct": -1.49,
+        "name": "NIFTY METAL",
+        "pct": -2.24,
         "catalyst": null,
-        "headline": "Public Sector Banks Record 8% Growth in Export Credit, Target Over 20% by End of Current Financial Year",
-        "source": "Indian Masterminds",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSkpNaW12M1c4S1B5MVVGUG1yWnhsamtPQUVjS3BLNmUzWjA1NkRLYnEyV3VfNndSS09tV0tfVzBVUFRrX05YUFFIbjBKQlNxZGhpeUJHM1pZcFNhR2NZV1lEcDhucExZUzVncFk1Sk05SWMzRkY5TWtpSUN3Q3llZHFfaW8zN2FPTzg1cjlYcVJndi16QjZHSGFxNEhaaVIxVlhFQlRvNmlIemZDYjlPMA?oc=5"
+        "headline": "BSE Limited shares fall 6.30% as year-end selling deepens",
+        "source": "Multibagg AI",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Qd3hIUkM3dExKb2hZWmpsbXVpVWZYRmxJN3pXTjdQa0pEd20yYkphRkJ4Q0d6Y3dLQzFmTzlDSFEtOHZrMjVwTGJDRTl4MjltSnF6ZmQ0YUw5TllkNDJnV090OVJwb3k1RC0xYTh4blZBQkhnNHpuZVFzUTNuNms?oc=5"
       },
       {
-        "name": "NIFTY BANK",
-        "pct": -0.86,
+        "name": "NIFTY FMCG",
+        "pct": -1.81,
         "catalyst": null,
-        "headline": "Sensex falls 337 points, Nifty settles below 25,300 as PSU bank, realty stocks drag",
-        "source": "bfsi.economictimes.indiatimes.com",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVWZvZmJNN0pJcTZUQU4zTFBqYXotYmN3SXM4NzdodHJuLVhXeXdZc1U0ODdMTzBPcXNaNVVyZVBHRjhQMjQ4OVRDRTByYWhmLVJJclZrbmhyRlpYUlQyUkt5WXV0bHU4ZVpEZXdoVlo3RUlTRl9IOG90bUtZYzA3U0JhRlVaQ0g1U1c0MHp3blNLc3I0eWRzbUM0Uk1hcFRFVDVaUjlqTExrQ0lKdFZqak5CYnVWaEx5TEFqQm5acjNWVkpmNW4xZW13WVpCbFUzMHVIMnN6VXPSAd4BQVVfeXFMUHpOTms4MjgwaGdDWk9iU0Y4S3NtZnVjcjFKVnpndFZ1QTd0OFozd2IwNlYzakQxU1lmQzYyQ0JVT1FaXzYzWDRDM2tLWEpCY1YtY1VoNjR4R2NDOThCZFJHbmJvd0RCb2hXQlNrS0lXWHpLYjl6TlExT0xORFV3WUlaRDFQaEg5bTc2aVR3bFhNY25uTkgyRHY3MUFsUHlKMlAzQ1EtSWgwWC1NME4zd1RFNUJ3U2lwd0lqT0lza2FFdmIwSEdaaS01V1BpSTF4ZlF6M3d5QjJqNXhraXJn?oc=5"
+        "headline": "ITC, Dabur, Patanjali Foods down up to 46% in 2026: Are beaten-down FMCG stocks worth buying for 2027?",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVjZaS3dfVDhGSng1TXRuUmQtWWFlTFo1YWx3ZzNyVWo4cERkX19BTVlBaHJOQ1JTUWNNZVZNUDhsRmRldjluRktINUQxbnc0NUpSRmRGVFV2Uk5xbUs5Zl9RamdydldCaHEzcjA3TlYybUt1cXBuRW5tVk5adXFlaEFaalRGUFdIZEIyb2hmM2V0czBWNF90SlNEMUZOYVg4aXFlajZiOFhRWkstVlRLSmRxUlRTWVRZeU5yX0loOXg5NllxVXlvUnhfc2tPR3JjOTNpVGhMOHhqaTNuVTNQSGwtelp4T0dVX29UZ1Q2UjF5VkJaZldmU2hFMnVaTk1Z0gGGAkFVX3lxTE1QSW9FbW40bC0tazhzVzNYNFR5Nlp2ZVVibzdrN2lkSVNJSFhSOVVCZ2x1NENObTByeHNYTTlsSmxFY3lnRVpTa29qUXRJVWRNTkdTUkZqTTB0QjQ2ZGx0cmpNdUJGMng2b2dGb2p3clVqMXM4QkJYakJwbExUeDhES05oaUU0T1ZCbnQ4bU9kRTdLWU9GSmlONUtFM2M1azdpcmc2ZF91cEpoTGZUTkx6al9QUmdWaGtxMGN2SEpkQUcwUV81azFoWTY3bU96UEs1all1WXRrR3pqX081MkZCTzBMRkVCcWcyMDZGaWVJSEtKQkcxS3otUDUtX0dUcGZISlp0Vnc?oc=5"
       }
     ]
   }
