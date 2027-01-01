@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-31",
-  "date_pretty": "Thursday, 31 December 2026",
-  "mood": "Risk-On",
+  "date": "2027-01-01",
+  "date_pretty": "Friday, 01 January 2027",
+  "mood": "Range-bound",
   "nifty": {
-    "last": 25309.9,
-    "change": 231.25,
-    "pct": 0.92,
-    "year_high": 26373.2,
+    "last": 25275.5,
+    "change": -34.4,
+    "pct": -0.14,
+    "year_high": 26341.2,
     "year_low": 22179.9,
-    "advances": 36,
-    "declines": 14,
-    "unchanged": 0
+    "advances": 21,
+    "declines": 28,
+    "unchanged": 1
   },
   "banknifty": {
-    "last": 62959.55,
-    "change": 306.1,
-    "pct": 0.49,
+    "last": 62838.0,
+    "change": -121.55,
+    "pct": -0.19,
     "year_high": 65193.4,
     "year_low": 49954.85,
     "advances": 6,
@@ -23,44 +23,44 @@
     "unchanged": 0
   },
   "sensex_proxy": {
-    "last": 25309.9,
-    "change": 231.25,
-    "pct": 0.92,
-    "year_high": 26373.2,
+    "last": 25275.5,
+    "change": -34.4,
+    "pct": -0.14,
+    "year_high": 26341.2,
     "year_low": 22179.9,
-    "advances": 36,
-    "declines": 14,
-    "unchanged": 0
-  },
-  "midcap": {
-    "last": 60870.75,
-    "change": 453.8,
-    "pct": 0.75,
-    "year_high": 64450.9,
-    "year_low": 52032.85,
-    "advances": 69,
-    "declines": 30,
+    "advances": 21,
+    "declines": 28,
     "unchanged": 1
   },
+  "midcap": {
+    "last": 60795.45,
+    "change": -75.3,
+    "pct": -0.12,
+    "year_high": 64450.9,
+    "year_low": 52032.85,
+    "advances": 41,
+    "declines": 57,
+    "unchanged": 2
+  },
   "vix": {
-    "last": 13.37,
-    "change": -0.02,
-    "pct": -0.16,
+    "last": 13.28,
+    "change": -0.09,
+    "pct": -0.61,
     "year_high": 28.91,
-    "year_low": 8.97,
+    "year_low": 9.25,
     "advances": null,
     "declines": null,
     "unchanged": null
   },
   "fii": {
-    "buy": 8812.41,
-    "sell": 7319.79,
-    "net": 1492.62
+    "buy": 1312.25,
+    "sell": 1995.9,
+    "net": -683.65
   },
   "dii": {
-    "buy": 14878.33,
-    "sell": 13595.83,
-    "net": 1282.5
+    "buy": 9280.52,
+    "sell": 10496.13,
+    "net": -1215.61
   },
   "global": {
     "Dow Jones": {
@@ -69,9 +69,9 @@
       "pct": -0.8841238231508421
     },
     "Nasdaq": {
-      "last": 24493.16796875,
-      "change": -236.65234375,
-      "pct": -0.9569513274238434
+      "last": 24493.169921875,
+      "change": -236.650390625,
+      "pct": -0.9569434295702589
     },
     "S&P 500": {
       "last": 7265.60986328125,
@@ -79,9 +79,9 @@
       "pct": -0.8979147159510533
     },
     "FTSE 100": {
-      "last": 10960.2900390625,
-      "change": 11.6904296875,
-      "pct": 0.1067755704345037
+      "last": 10960.2998046875,
+      "change": 11.7001953125,
+      "pct": 0.1068647656315921
     },
     "Nikkei 225": {
       "last": 61060.4609375,
@@ -89,21 +89,21 @@
       "pct": 0.5014373947141242
     },
     "Hang Seng": {
-      "last": 22723.810546875,
-      "change": 227.720703125,
-      "pct": 1.0122679305900208
+      "last": 22773.48046875,
+      "change": 49.669921875,
+      "pct": 0.21858095398454486
     }
   },
   "fx_commodities": {
     "USD/INR": {
-      "last": 93.58000183105469,
-      "change": 0.00749969482421875,
-      "pct": 0.008014849077456627
+      "last": 93.55500030517578,
+      "change": -0.1262969970703125,
+      "pct": -0.13481559362146495
     },
     "Dollar Index": {
-      "last": 107.48100280761719,
-      "change": 0.4810028076171875,
-      "pct": 0.4495353342216706
+      "last": 107.44000244140625,
+      "change": 0.44000244140625,
+      "pct": 0.41121723495911217
     },
     "US 10Y Yield": {
       "last": 5.199999809265137,
@@ -114,118 +114,118 @@
   "movers": {
     "gainers": [
       {
-        "symbol": "BSE",
-        "ltp": 4149.9,
-        "pct": 4.64,
+        "symbol": "EICHERMOT",
+        "ltp": 8846.0,
+        "pct": 4.25,
         "catalyst": null,
-        "headline": "Stock Market Holiday 2027: Will NSE and BSE Remain Open on 1 January? Check the Full Trading Calendar",
-        "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYUpHWDBlZXNpQWZhNjk2MEduY3hYUERPNWowamZKSURmN3JDcDBkZEVlSFFWRjVuUmYyclE1aTNKbE1LV1ZRQjFZSFBnUTNTaXp5eDZmTm41WmtmTV9pa1YybjRJQmFESjdPWWRydjJCZTNla1pXZ1lMM3hHUjM3TmVTQVBpMGZBUWV5YjBtOUxDb0xXYWxrcVpGNHA1RFlGb0RjV3k3WVVqY3ZjVnVfdHo4OEVIb0xmZkhULVlwdEMycDhwWG1yb0R0ZWV5VGJ2Y1J3aFVTODhkUQ?oc=5"
+        "headline": "EICHERMOT Share Price Today - Eicher Motors on NSE/BSE",
+        "source": "scanx.trade",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhSWhtZGlqcEFienFqeDRkbmtMbjJqb29JM3c3RjRxV1FrakR3VE5ucVdVM2dWX2JsVFFUX2E4aFpZZzRzLW53WGVNNkNyTGJCMVIyWjBtTy0?oc=5"
       },
       {
-        "symbol": "BAJAJ-AUTO",
-        "ltp": 10840.0,
-        "pct": 4.23,
+        "symbol": "NESTLEIND",
+        "ltp": 1310.0,
+        "pct": 2.04,
         "catalyst": null,
-        "headline": "BSE, Bajaj Auto, UltraTech Cement, Sun Pharma top gainers and losers on Nifty and Sensex on Thursday",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmlYV1QtOTNUMFR2MDhJSjh3Z1dCRDNmUUI4VjhNdGlYMjVFTVhuc1VZV0pnaEJJVjc3YjNhYjFEOEhtMU8yMzVjUmxrV05na0lFRlYzaW5ISmFGNXFLMzRpVGFvTGwySU5QbmN1M3pCU05sT0htbjMwWW0xSnFmZkhBRmJDbVlqaUdmWTIteUNCcTNRS1M5d0dwOWxKQmlsaUc4Y1owQzhwV3R1Sm10WmR2ZUVqY3JCdE1sYmpIWG1GV1BtV2x1dUxzdzNTVmlLdmt2U1ViS2g4cG03eGtIMEFjR056S2FMMURoa3YybDFicE5ubTNSOTFLWXpjSW1H0gGGAkFVX3lxTE1ZMXd2eHRIYVdjWXNSRDFzUVY1cnlLWmhrWllxNTBQY0lvUm9UNjU2Wmc3SG5rcUZ0dkpMQVRXMEgxMTU5QXcxSFZqbEMzcFB4SXpqQ1NVb296RmI4eWFDOHNBZXBnTlNJME9aa01NVnN1Qk9wRnFBRUVvTGxKNEM5Z2NOamdqOUlySlRkSUZRdjBoNmZPb2VxRnBoMi1UVFdBZlJuOWdJaWlvak1mRDRDSGZQLWRFd1dLUXJxdHVxSTAwa0d4dHdTbWg0TWpNemJlZEFrNzktd0hUa1pQbk5uaGdYRnc0QXFaMnU5c0JBZWxNRjZZSl96S2JRYlFFR2VaeWl0Mnc?oc=5"
+        "headline": null,
+        "source": null,
+        "link": null
       },
       {
-        "symbol": "HINDALCO",
-        "ltp": 908.95,
-        "pct": 3.87,
+        "symbol": "AXISBANK",
+        "ltp": 1423.2,
+        "pct": 1.53,
         "catalyst": null,
-        "headline": "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQ3NpeUl5ZlZOSC1mWHdJS2UxLVVQZjFIeklwemFnd1dsVE5hWmN0N014MmItZnVpY3ZpbVYwRTducWZxUmVRNGxOcnNVbFU4elNDTnF6anF6RjlNekE5ZU9xbVA3a1hGcXpjQW1BWVhoVTRIWmc3bzh2STE0TEh2Z3RIVmw1WFgwOXRzQ2RJNG1pMDVMWkdCY3J0MUE3cHNCVXhfY0JtMEswbHhsNDlOVGxCZHhwMVhsbU9FODFjcFBZbFBxY2NGc1lCSk9wUnVhZzlFSGRidHJ0bHo4TFlGWXpWcUJuNTJPTE5YZHpGalZOMlFRMThZNUx5WER0WEZybzd30gGIAkFVX3lxTE0tc2Y1OXFXNXpZVi1LdzlIZExDTnBqeUZ0MHlRYzZkTm42UUh2QVdPSlFJMEp6Sm1ZVTlTTXYyT2dzN2h3dmZpa3hzWjVSUFpycnJxRWk3UTNacFlYMVBnSXBUanpCbUo0WUIwSHpua0pMTFVGNjNxaGRKalRrQmt6S1pCXzY0S0c4Qkpqc2dERWNRWlRYTW1ScjJfU1dtVFh0UkRpSklnZHRvYjNrSnFqUzVIV2tXRi1sTG5CWUhLWW1wZ3hsWmJTbTdabjN2ZWtmUl9LRnZFclo2bU9jdWtMeUlsdldkRUZTbUxOSkI5cXU2OVBQMTBDS2RHUlNiazVnb3g3RlRZSQ?oc=5"
+        "headline": "Axis Bank Shares Slip After Cybersecurity Incident Disclosure",
+        "source": "BW Businessworld",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRkpqS21nbHVOR3FxUkZzbzJHNlE5REtVb2lIOXFMYll2X0hjMV9oSERMRzRfOEI3bjZJZGIxSVBzeVItUHNja3FyQmJzZG55LTBsa1pnbzl5YUN6YlU5MF9fRWxkbUhUMmtlT2pMVFY0YnRrSXFCVEUxQ0pUZVRZWko2aXZEVkZ3bDEyckxCWXVOd2Z2OFZwNTJPbkN4UF80SWJqaUhuYlA?oc=5"
       },
       {
-        "symbol": "TCS",
-        "ltp": 2518.9,
-        "pct": 3.56
+        "symbol": "TRENT",
+        "ltp": 3423.0,
+        "pct": 1.33
       },
       {
-        "symbol": "KOTAKBANK",
-        "ltp": 521.7,
-        "pct": 3.04
+        "symbol": "MARUTI",
+        "ltp": 13000.0,
+        "pct": 0.95
       }
     ],
     "losers": [
       {
-        "symbol": "ULTRACEMCO",
-        "ltp": 11590.0,
-        "pct": -3.38,
+        "symbol": "SBILIFE",
+        "ltp": 1677.7,
+        "pct": -2.74,
         "catalyst": null,
-        "headline": "UltraTech Cement (NSE:ULTRACEMCO): What Triggered the Share Price Movement on 31 December 2026?",
-        "source": "Kalkine India",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMEtad0hHSHBTRXhlLWVDcnJnQlNvWVRfbEh2Nm5UV3ZBZHI1a0cwdm1vYmJhbHg1M21UR0VRbnM4RW9mMGdFQkliTE0xUzlGamFGVkc2bFNnSjZZYUJNU3F5aHdmc3RDTHFuZWZzS0RTSjFnTDhGYmZUMUViaFJiQTgxYm5RMFg3Qk1QcWNJeU1qZTFySVRXakRYcFNaWWdYcU9adWYtcnZweU0xU0JmX1VNRDZwdmplU09HUU5WOFBsbGtyaUZNb1lVQmZseHVvVkxjXw?oc=5"
-      },
-      {
-        "symbol": "SUNPHARMA",
-        "ltp": 2136.0,
-        "pct": -3.18,
-        "catalyst": null,
-        "headline": "BSE, Bajaj Auto, UltraTech Cement, Sun Pharma top gainers and losers on Nifty and Sensex on Thursday",
+        "headline": "Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Frida",
         "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMmlYV1QtOTNUMFR2MDhJSjh3Z1dCRDNmUUI4VjhNdGlYMjVFTVhuc1VZV0pnaEJJVjc3YjNhYjFEOEhtMU8yMzVjUmxrV05na0lFRlYzaW5ISmFGNXFLMzRpVGFvTGwySU5QbmN1M3pCU05sT0htbjMwWW0xSnFmZkhBRmJDbVlqaUdmWTIteUNCcTNRS1M5d0dwOWxKQmlsaUc4Y1owQzhwV3R1Sm10WmR2ZUVqY3JCdE1sYmpIWG1GV1BtV2x1dUxzdzNTVmlLdmt2U1ViS2g4cG03eGtIMEFjR056S2FMMURoa3YybDFicE5ubTNSOTFLWXpjSW1H0gGGAkFVX3lxTE1ZMXd2eHRIYVdjWXNSRDFzUVY1cnlLWmhrWllxNTBQY0lvUm9UNjU2Wmc3SG5rcUZ0dkpMQVRXMEgxMTU5QXcxSFZqbEMzcFB4SXpqQ1NVb296RmI4eWFDOHNBZXBnTlNJME9aa01NVnN1Qk9wRnFBRUVvTGxKNEM5Z2NOamdqOUlySlRkSUZRdjBoNmZPb2VxRnBoMi1UVFdBZlJuOWdJaWlvak1mRDRDSGZQLWRFd1dLUXJxdHVxSTAwa0d4dHdTbWg0TWpNemJlZEFrNzktd0hUa1pQbk5uaGdYRnc0QXFaMnU5c0JBZWxNRjZZSl96S2JRYlFFR2VaeWl0Mnc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYVZzT1R0ejZmZmRFaGY5OUc1Q3RZM2xzZ3RET01GeVp2VUwwRUZ6eHV2c1V2VkJacFltZGduU1hybHk2MEtBcTFvYWdFaHc2ZXhnWWpsQWZ5SDNabVR4dVotWjZPQW1fcnlQbnlDVmZBSU96dTgzYzIyX1U5RF9hc0J3ekpvNWNZeHljTjgwb3ZoRHhYamJhU3FHS05kVDdmMFNDMjh1YVhzZ2w5VTJYNzRKVE5ieHoxVWZoOU0wSVNab3pLLWFsYWdjb2diT0FWeGFUOV9ZakY2Z09aNjZtTUc2OUZHWEtUX2lBRklxdzZBaGZ0YmxkbEhqTzhpV0FWcU5Xbi12X0lCZ9IBjwJBVV95cUxOUEluYjhMUzNCMHpYVXNhN2xJTDJRMlRCMXlkS0s5a0pPYjh4SEQ3ZDhsSzVfTDdoODJEMWdEMWF3aUN1MFBQNHJYN3dIMVhyVUxSY25qU0s5b1M0MkVKUXY5RHVqVnZCNTNJWnhGVEdCRVViUU1pelZFMWVPN2pTaU5mN19EaGhSWWgtcFVhcE13SUlMWm9TRkxwLVNhaXo2VHJhRE9ONmRkcDBiV01YTGhNX1JyYXd4VE9veWI4MzBCdEJsSXg1bnNOVnk2eVp5TEdVMV9hMTAxaUtOSXp4eUVoc0twSFZWSDl6NzFxcHoxempNODVpdlpGLTdjUU1UVUZLaE1COVFiS01ab1p3?oc=5"
       },
       {
-        "symbol": "GRASIM",
-        "ltp": 3120.2,
-        "pct": -1.76,
+        "symbol": "ADANIPORTS",
+        "ltp": 1817.9,
+        "pct": -2.16,
         "catalyst": null,
-        "headline": "Naman In-Store (India) Profit and Loss Reports",
+        "headline": "Eicher Motors, Nestle India, SBI Life, Adani Ports SEZ top gainers and losers on Nifty and Sensex on Frida",
         "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEl1ZVdaUVBxQmhLUXpnSVpLRmtwV2RfMFFsV0pZeThqV0x5ZHRDaW5DV3hpa2w3Tm1wbWNoeHo0TTBfT0VxcVdzd3kycGp4UWo4Ul9LRThvYkhqVWs1TjBrX3o1NktKREFGaW5KQnRMWjNoMDlObk53Q2o2cXRjY042WXZYNnpTZm1vQWZrMjhOVGtfNmtTVWo4SG91dWdORXI2TDFR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYVZzT1R0ejZmZmRFaGY5OUc1Q3RZM2xzZ3RET01GeVp2VUwwRUZ6eHV2c1V2VkJacFltZGduU1hybHk2MEtBcTFvYWdFaHc2ZXhnWWpsQWZ5SDNabVR4dVotWjZPQW1fcnlQbnlDVmZBSU96dTgzYzIyX1U5RF9hc0J3ekpvNWNZeHljTjgwb3ZoRHhYamJhU3FHS05kVDdmMFNDMjh1YVhzZ2w5VTJYNzRKVE5ieHoxVWZoOU0wSVNab3pLLWFsYWdjb2diT0FWeGFUOV9ZakY2Z09aNjZtTUc2OUZHWEtUX2lBRklxdzZBaGZ0YmxkbEhqTzhpV0FWcU5Xbi12X0lCZ9IBjwJBVV95cUxOUEluYjhMUzNCMHpYVXNhN2xJTDJRMlRCMXlkS0s5a0pPYjh4SEQ3ZDhsSzVfTDdoODJEMWdEMWF3aUN1MFBQNHJYN3dIMVhyVUxSY25qU0s5b1M0MkVKUXY5RHVqVnZCNTNJWnhGVEdCRVViUU1pelZFMWVPN2pTaU5mN19EaGhSWWgtcFVhcE13SUlMWm9TRkxwLVNhaXo2VHJhRE9ONmRkcDBiV01YTGhNX1JyYXd4VE9veWI4MzBCdEJsSXg1bnNOVnk2eVp5TEdVMV9hMTAxaUtOSXp4eUVoc0twSFZWSDl6NzFxcHoxempNODVpdlpGLTdjUU1UVUZLaE1COVFiS01ab1p3?oc=5"
       },
       {
-        "symbol": "TITAN",
-        "ltp": 4721.0,
-        "pct": -1.55
+        "symbol": "CIPLA",
+        "ltp": 1482.1,
+        "pct": -1.74,
+        "catalyst": null,
+        "headline": "Capital India Fin Nine Monthly Results, Nine Monthly Earnings for Capital India Fin",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa3R6WFhTdVcxVnZ4RGdOZWp4a1hXWFZzR0ZBajBFOEZaR0JBYjJ3bHVkTEZFemJPcVB4b2xYbExQNldyS2JBSVBycjRlNGpDV0hpU0E1UndnUVRtOU5Lb2x3M05uUlhBRlFoVE0yX2pRN1Z3NjI1UVVPZl9yWHVKTGU5dzhSY0h1STZnM09hLVdFQTNxSDNZOXdFaw?oc=5"
       },
       {
-        "symbol": "TMPV",
-        "ltp": 246.4,
-        "pct": -1.22
+        "symbol": "INDIGO",
+        "ltp": 5300.0,
+        "pct": -1.58
+      },
+      {
+        "symbol": "MAXHEALTH",
+        "ltp": 1100.0,
+        "pct": -1.42
       }
     ]
   },
   "catalyst_sectors": {
     "top": [
       {
-        "name": "NIFTY METAL",
-        "pct": 2.15,
+        "name": "NIFTY AUTO",
+        "pct": 0.51,
         "catalyst": null,
-        "headline": "Metal Stocks Rally: Hindustan Copper Surges on US Copper Tariffs",
-        "source": "Rediff MoneyWiz",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcUJXQWJFZEh0R2NwNFRPMDBoT0lfbHpxZkJOak1qLURLSE1EY2NyNkFwRHgwQldoV0xfN0lzYmd3WmYxWUxBbW5Za2gtYmlST0x3UHcydGJkRmFIM3dvSG12eHNST0pUckw4MWpYUFBLd1ZySS1KQmk0UzRnMURIQ05NMy1nOW1BNV8xVEM3REJ6Snl0M0MzME1PYnJ1alBvTlBLYy1SRjR0V1cyYklnaE9mNlZIZ9IBuwFBVV95cUxNbm5lQzRPNjk0UFFyT2tGSUo3WFZDMmlGWVNqWGpUbzNad2NvYkFwaHlvaGlCR0puSkRZWUpoMjJ4Y3FxVVdITFh3YVB4NU1JWW9wOFRMVEhqTWdUUG4zaHgtQnlQNl9NS1ZsUTFhbkgwakpGOERaVTd0ZFZUTV9sUGVmanNOdEN5YzlDSE9oZlB5RTJnMjlRZ3p0X0pQQ21Ya0o1dFY3VjR3Y29ET0x1RktBTWtXUkNSbmhR?oc=5"
+        "headline": "Sensex, Nifty erase early losses as auto stocks gain",
+        "source": "BusinessLine",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2dSRVdJcXJBOVU3bG9FUkg3RTVuVFI0Y0kxLU1JbEI1UjEtc3lPNXVBUjlIcWFUVE11RUNqZWtUeFp4Wm1MY1JkY1YzSVRXckVCTENySlA3bW5kamxsZVFaTGRacTM5cHZNZXIwX1BxODUwbksxMXhna2NianBBZmVpOE9WMldrd1N3al9MSllZR3RQTC1PVmlpMk9CZ1l0eUNDRVBUdFdkb1lZblVkbkNiejg1VjTSAb4BQVVfeXFMUEowRzZWbDBLX0pTRm9CWDNLVFZmY3VPZ0dUS3RmQ2FzdjJyZHlqMUU3UjUwazNvTlhVSFo4RnExSkMtSm02YXU4RGpqZWUyckZ6N09BU3lINzNScFJKeVBHYzBLTHg5OGxJYl9pU0VMVlhWLVh6dk5YcThURE5RUDhlanNZamlqMzF2aTNkQkFlMzBqc3BVejV5Ym95Y0RkWlc4aU0zYjNmbXJaSkZveEZYSHZVSEZ6OHhoamh6Zw?oc=5"
       },
       {
-        "name": "NIFTY REALTY",
-        "pct": 1.98,
+        "name": "NIFTY FMCG",
+        "pct": 0.4,
         "catalyst": null,
-        "headline": "Real Estate Stocks In 2026: Which Developers Benefited From India's Housing Boom?",
-        "source": "NDTV Profit",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlBIOUdqWGE3UGR6bHRPTFlOeEpGaERSSkVCQUpEWXR6M2dyOXZMM0FEdlhncjE0TkJBMjkxVVljTnhTeklySGNHRVBOMjA0cnlnXzRvV044VlRUbXU0VHoyVkFGVXIyYzBhaVFvWGRvdDgtY1pGdnJvRVVVS09tekhvY2JFRGlMSFpEeFB3RlNjY2pubWxWRUxocDFpSTRNWmc2YmIwRmkyQlFhTlZlWmlHYTE2akRPc1otY053Y9IBxwFBVV95cUxOWWc2aEVHTlF6MkE0dHRaRE9RR1gwM2RMMU45Y3k5RHo0aGdkU3k1WEt1cERmTmxPU3Nma1FYRFpJV3BnSGVhd2VQSFdQeG9fcjZveWFCclpiQi1XNXAzWG5xWDBJSGk3MWs2WkdqUE0xZHN0Z2g4ZlozWGI1ZVlOZjh3bTYzaUlZYmxYQmhCZVJiSXNBaDFFSnVickp1dkgwV2NwWVV5ZGJTaU12Vko1Y2lTV3NrRkFQWTJlMW5VR2Z3ajQtRXFn?oc=5"
+        "headline": "Nifty 50 Holds Above 25,300; Auto and FMCG Stocks Lead Sectoral Gains",
+        "source": "Dalal Street Investment Journal",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORzJYS3NkTUxUeTdEYjdCQXlTYngteFk5aEtyZUc2NmNfaFBlTTJNSmZzQnFOd1FORVM1R0VkZ1ZxNnJPMG1DZE80ekZ0MGMtajhNeUpqeXc4SFljXzhZcUZ1TV8ydVRseXhHeWtfaTlDU193OEh2enV4QmhxZ1d0RWZYekhLVVVBdEM0NDBUZ2p4bm1GdkxTeHcwcFBzdzZJYy1XLU5iZk9CVmxON21DYjVhdGtCT1U?oc=5"
       }
     ],
     "bottom": [
       {
-        "name": "NIFTY PHARMA",
-        "pct": -1.05,
+        "name": "NIFTY REALTY",
+        "pct": -0.97,
         "catalyst": null,
-        "headline": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVHZjVmRLZzI5Qk5qNHgwcGRQVmRRYW41Qkp1eTZvdUdnSTMxejZBTWo5WHJ4VFZfdjBvY3Nxemh6QU1iSkxqZWV2TjRTUmkyY191YWlDaHRxSnNkVXlDX2NqM0lXdFhKYXRNVlRwMkVXZTNpUk9tMVhPTV85YWhJdnZKV1NnYXBJZ3FXRFlzX2gyNEJTV1Q4ZkVvYWduaEtFRGs0QVJ3SGwteWgxMDRUYmJPY2wya1lSdXI0Q0pBQzNkcXV6UW1VeXdaTGlRMHlDdVNhTTZZWnNqLWNNMFZlQ2FwYlFhdHR6OWtRVjRFX3d1aElKajQ1aUJZcVRpMmt4bmVr0gGIAkFVX3lxTE1NSFRIRkJzMF9aQmxUeVJoOEVkZWRmOWgzbHRjSnBIRklXRmtKMU1YRzc1SEs1M2F2YzB4dzd4NFZtVWliNERHTHoxdFpqekRrR2xWcloyeks3c2hHSmF1cUNxTUhaaklBRDVDeFNKQ05JOExYYUxHQjQ5UVlQMTI0Tm4zbkFQWlZBOWI5YVhxdURRWF9DaHZNd2NJcEVTUHhYZzduZUtEbWE4cXZCVWs1ODBUbXBzZllsbmc0NTE2RnppZmVscWV6VHZRNGpvOFZwUWlQZ3dMVDVXdzFtbmxsNnhHbm1HZWUtV2U4eXVGUWNhdHlYLU5nZXBTcnNIaWRyWE9PWWlZZQ?oc=5"
+        "headline": "Indian Real Estate Draws Record $9.1 Billion In 2026, Residential Bets More Than Double In Q4",
+        "source": "NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUnMyNzFBU2hGLUF6WFZTa1BodzFVTlo1bmdLdndHVHhDcFV1dTc3R1E2alpfeUIwOVdobktvTHUzcjZ6ek5FNjJZWDg5ajV0Y1NSeVpoTnAxLTcwYnhvX2E2QmQ2QzhUYmZlRXVYbXFJY05ZUmRPb2dZY2ZybmdDQU54c0djeVZWQWlHSjBFVEZHeFh3OU5EMGQzaGRDZEJ6dldlNGxfOGt6cWROVnUwajdmUkJBclJCVGhOQVU2WW1vS25SdERGVmdBZDBlOVlwWkHSAdoBQVVfeXFMT0xEd2tXSTBXaHVhY1dxUlV6RmtGSnNNWFI2Z2tVSkVUVlVnQ2tmU3NaaExzdGtVSXhnT3RVODEyeUhmcFdPVXBUS2dSTUM0QmFMbFRoR190UzlHNjh0WlFqTnlmTE1jcDFKRjV1S3k2QzFVNENIS0RwZ283VWItS0dKYkU3RTk0dnU3TFhCdktEUlIxRGpqZlZ0bnUyeW84VzBUV05CbVdNNFYtNDdYTHVGWUNfUHhadEVqem1DNUlCZUpqTGtfMVd0cmFDY25sY21vaWRoV2gtQ3c?oc=5"
       },
       {
         "name": "NIFTY PSU BANK",
-        "pct": 0.06,
+        "pct": -0.96,
         "catalyst": null,
-        "headline": "Banking News You Can USE: 10 Major RBI Changes from January 1, 2027",
-        "source": "Indian PSU",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55a1NOUXE3dVlMYkhCQ0h3anBnaUFKR1F2aGx2b1FEcERfeVUzTWF1Sk5PamZkbFB3T05sODRfX0VHdlI5bFNXRUpPMWRDN0REVnoyYUpJWW1SYVozTGVkX2dxejNEUHNqTWxDdUpETG9JQ1dnSXdRa3Vn?oc=5"
+        "headline": "BSE SENSEX Slips 0.12% to 82,154.55 on First Trading Day of 2027 as Brent Tops $90 and PSU Banks Fall Amid US-Cuba Tensions",
+        "source": "BBN Times",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQkpXS3hVOG5oN09wSlZnTHB2X0FPNDQxMWR5bC1weVBOMFhzY3d5ZXFPb1ZrTEd3bGlkRDEtOWdydmR3ZjBnejhFS2poVUpTYWVGYzB4TkMtaU41Znd3VzE1RXk1N1haSEJzTHFidVVEWGFnb2JxRTJjckVVM21sTDZzNEF1T0ltTDdNMGd3TTVSamYwYTVmelVrSXBtN1g0MW8zQ0QxMzZOVWNaZV81cTBuN0ZOci1CVnJrNW1kSXJ3d1VtQjlZc2hfa0loZXY1Y0luTzBFWmhIdEEzVkR2YW5RaWcyd25PWkJuNA?oc=5"
       }
     ]
   }
